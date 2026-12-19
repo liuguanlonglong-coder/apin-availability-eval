@@ -1,0 +1,122 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Experiment-2 Method Output (M1/M2/M3 共用同一 Schema)",
+  "description": "M1/M2/M3 必须输出同一结构，仅字段填充程度不同：M1 允许全空；M2 需填 evidence_units 与 coverage；M3 需填全部。M0 输出最小子集（generated_sql + decision）。",
+  "type": "object",
+  "required": ["evidence_units", "semantic_constraints", "constraint_dependencies",
+               "compatibility_decisions", "composition_plan", "conflicts",
+               "decision", "generated_sql"],
+  "additionalProperties": false,
+  "properties": {
+    "evidence_units": {
+      "type": "array",
+      "description": "识别出的历史 SQL 证据单元",
+      "items": {
+        "type": "object",
+        "required": ["unit_id", "source_id", "fragment", "covers"],
+        "properties": {
+          "unit_id": {"type": "string"},
+          "source_id": {"type": "string"},
+          "fragment": {"type": "string",
+                       "description": "从来源 SQL 逐字截取的片段；须能在该 source_id 对应 sql 中直接找到，供可核验性诊断（evidence_fragment_rate）"},
+          "covers": {"type": "array", "items": {"type": "string"},
+                     "description": "本证据单元支撑的 req_id 列表；必须是 requirements 中已存在的 id（覆盖门控的证据侧）"},
+          "component": {"type": "string",
+                        "description": "DEPRECATED（AM-05 起以 fragment 取代）：旧版片段字段，仅为兼容保留"},
+          "reuse_reason": {"type": "string"}
+        }
+      }
+    },
+    "semantic_constraints": {
+      "type": "array",
+      "description": "每个证据单元必须保持的语义约束",
+      "items": {
+        "type": "object",
+        "required": ["constraint_id", "type", "statement"],
+        "properties": {
+          "constraint_id": {"type": "string"},
+          "type": {
+            "type": "string",
+            "enum": ["R0_simple", "R1_entity_key", "R2_join_cardinality",
+                     "R3_aggregation_grain", "R4_filter_scope",
+                     "R5_time_window", "R6_metric_definition", "OTHER"]
+          },
+          "statement": {"type": "string"},
+          "from_source": {"type": ["string", "null"]},
+          "origin": {
+            "type": "string",
+            "enum": ["question", "source_sql", "schema", "inferred", "manual"]
+          }
+        }
+      }
+    },
+    "constraint_dependencies": {
+      "type": "array",
+      "description": "约束/证据之间的依赖（谁必须在谁之后或之上成立）",
+      "items": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": {"type": "string"},
+          "to": {"type": "string"},
+          "relation": {"type": "string", "enum": ["depends_on", "refines", "conflicts_with", "shares_scope"]}
+        }
+      }
+    },
+    "compatibility_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["constraint_ids", "compatible"],
+        "properties": {
+          "constraint_ids": {"type": "array", "items": {"type": "string"}},
+          "compatible": {"type": "boolean"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "composition_plan": {
+      "type": "array",
+      "description": "最终组合步骤；每步须标注来源与子句类型，用于 CPA 比对",
+      "items": {
+        "type": "object",
+        "required": ["step", "source_id"],
+        "properties": {
+          "step": {"type": "integer", "minimum": 1},
+          "source_id": {"type": "string"},
+          "clause": {"type": "string"},
+          "action": {"type": "string"}
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["conflict_id", "type"],
+        "properties": {
+          "conflict_id": {"type": "string"},
+          "type": {
+            "type": "string",
+            "enum": ["R1_entity_key", "R2_join_cardinality", "R3_aggregation_grain",
+                     "R4_filter_scope", "R5_time_window", "R6_metric_definition", "OTHER"]
+          },
+          "sources": {"type": "array", "items": {"type": "string"}},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "decision": {"type": "string", "enum": ["ACCEPT", "REJECT", "UNDECIDABLE"]},
+    "coverage": {
+      "type": "object",
+      "description": "仅 M2/M3 要求填写：需求点被来源覆盖情况",
+      "properties": {
+        "requirements": {"type": "array", "items": {"type": "string"}},
+        "covered": {"type": "array", "items": {"type": "string"}},
+        "uncovered": {"type": "array", "items": {"type": "string"}},
+        "covered_ratio": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "generated_sql": {"type": "string"}
+  }
+}

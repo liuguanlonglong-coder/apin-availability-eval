@@ -1,0 +1,112 @@
+{
+ "manifest": "APIN artifact manifest v2 (extension)",
+ "date": "2026-12-18",
+ "note": "Extension only; the 17-script Manifest v1 (p5/artifact_manifest.json) is unchanged. D1-D3, F1 (the Box 1 reference implementation), L19, L20/L20b (width-unified comparator recheck), L21 (Gold-audit raw-file re-derivation), L22 (permutation-oracle verification of L20's comparator) and the Gold-audit traceability files B1-B5 are post-hoc read-only materials with zero model calls. L20/L21 were added on 2026-12-18 with the V37 revision; L22 was added on 2026-12-18 with the V40 revision; B1-B5 hashes and the derived disagreement table were added on 2026-12-19 with the V45 revision. B1 and B2 are independent pre-adjudication reviewer sheets (B2 is a shorthand record: Q1-Q3 coded for 180/180 cases, Q4 = U in 180/180); B3 is the item-level adjudication record and the only file holding final labels; B4 is the merged worksheet; B5 extracts the 16 binary disagreements with both verdicts and adjudication notes. Per-cell re-execution decisions are in _audit_l20_cells.json and _audit_l22_width7_cells.json.",
+ "files": {
+  "_final_verify.py": {
+   "bytes": 12135,
+   "sha256": "3a271261a23660e21f2ae5e000c086706c92a17f021de1550184b02ecf029ae9"
+  },
+  "_final_verify_comparator.py": {
+   "bytes": 7941,
+   "sha256": "a529603829d5b252933cafbcd05cc5ed982a5048a14d1cc25c75325e5b1ad265"
+  },
+  "_audit_fullframe_round_counterfactual.py": {
+   "bytes": 10169,
+   "sha256": "e573cb3e150028539573fae44099f0ea2481736ddfd5818fc2f3f291de0bcfd8"
+  },
+  "protocol_card.py": {
+   "bytes": 5734,
+   "sha256": "198ed7c91b884e40f55138052bdcd7930b2ac49f2f76df4c6423242f82bcbb94"
+  },
+  "_final_verification.json": {
+   "bytes": 35178,
+   "sha256": "a379546a350ecfb454551776ca2507733ab53c90ed5ff05f978335df3f2dad67"
+  },
+  "_final_comparator_verification.json": {
+   "bytes": 10327,
+   "sha256": "5f4c2d0722b7386836d1adfdfd1ac3ba69abf5407235b70b76b1f414f28d6ebb"
+  },
+  "_audit_fullframe_round_counterfactual.json": {
+   "bytes": 9197,
+   "sha256": "35d602926fff9b10acfb0eedc9662aae9bb6007b40acc793f4888cb567a37938"
+  },
+  "_audit_l19_column_width.py": {
+   "bytes": 3299,
+   "sha256": "ecb08875252d8cd40b0bf8ec73f1414d218c738e113cdadef89d18f5906a2b6e"
+  },
+  "_audit_l19_column_width.json": {
+   "bytes": 1742,
+   "sha256": "f355b3d14a28cc6aebb3b050e8f53cfc8fd549b5d5a3c9f0c3b0f1c76288af8b"
+  },
+  "_audit_l20_comparator_width.py": {
+   "bytes": 18256,
+   "sha256": "3fdd48bef3bf09572d0a1627ce92050bce756cabd795148c8a620dc4895cf9eb"
+  },
+  "_audit_l20_comparator_width.json": {
+   "bytes": 30756,
+   "sha256": "ffa41beb280cc510f547fe5611340b046f349ac5f547e990fa1cbcf0eeebd105"
+  },
+  "_audit_l20_gate_summary.py": {
+   "bytes": 6626,
+   "sha256": "33be922bd8c3eaa7fc945670de9cbf31809ac9322f87c3081c363f5c576ccc78"
+  },
+  "_audit_l20_gate_summary.json": {
+   "bytes": 64833,
+   "sha256": "1fb55595620715162b98ae43bc35c3b5314e6f6b624629f518370d6459e2f145"
+  },
+  "_audit_l21_gold_raw.py": {
+   "bytes": 7938,
+   "sha256": "641d17c05ce599bff3d09ffda664fc125c4a916017c113cd0fa388f0cb4c185a"
+  },
+  "_audit_l21_gold_raw.json": {
+   "bytes": 3655,
+   "sha256": "a5522a07ed5152d9e12311aec608b4a4be5a9701de4d6fcd7c607b8e568a1b58"
+  },
+  "_audit_l20_cells.json": {
+   "bytes": 1349484,
+   "sha256": "14cfa1180ee6f4238354c9326ab980ca1f7e3a7a9985b83db196af65ca7aa8c9"
+  },
+  "_audit_l22_oracle.py": {
+   "bytes": 16479,
+   "sha256": "733840031ba5050a499b8eb95ed9bf7e698236c4b70f70debf60e337fa81e084"
+  },
+  "_audit_l22_oracle.json": {
+   "bytes": 12216,
+   "sha256": "4f6655f82db6ae0da0d962897b069074e865d71728da5772b1eb6406f7f42efe"
+  },
+  "_audit_l22_width7_cells.json": {
+   "bytes": 112668,
+   "sha256": "3e87194295684c56f52f06cd48f2ac6affeeb365c41a71de469bfc617d180ee1"
+  },
+  "gold_audit_review_r1.csv": {
+   "bytes": 348558,
+   "sha256": "af7252b247750628b2542c56a5b35d9b2cd2d66dc4a2587bf248af5a7b0e6dbc"
+  },
+  "gold_audit_review_r2.csv": {
+   "bytes": 378493,
+   "sha256": "5862a2c4049813f171f9732c8820b0f61a4e2eafd54b44caad59847cdab822c9"
+  },
+  "gold_audit_adjudication.csv": {
+   "bytes": 411129,
+   "sha256": "2db1864ccdc58030ff014962126d305335156c8e39a837a93e4f704060f8b97b"
+  },
+  "gold_audit_worksheet.csv": {
+   "bytes": 401393,
+   "sha256": "c6c4b5c869c5df5e94b937cb8720ac9948b4abc93a036869d553ad31ba445087"
+  },
+  "gold_audit_disagreements_16.csv": {
+   "bytes": 3579,
+   "sha256": "df831a9f4620144c54270007d77653bf443082b7397265d056a2361d94440f62"
+  },
+  "gold_audit_results.jsonl": {
+   "bytes": 72104,
+   "sha256": "e991c83b6561362f7e93042e8ac30c9ff46466a2b228c527a6abd70ecc46ea5e"
+  },
+  "gold_audit_r1_verdicts.json": {
+   "bytes": 39135,
+   "sha256": "5e08e25bee9f4247fb3eda317bc338345c97607208f6f9be3abb39bd36565930"
+  }
+ },
+ "updated": "2026-12-19"
+}

@@ -1,0 +1,17 @@
+﻿sample_id,database_id,group,subgroup,reviewer1_verdict,reviewer2_verdict,binary_r1,binary_r2,adjudication,adjudicator_notes
+v2_8c52f674cdd7,debit_card_specializing,NO_ROUND,no_clue_word,GOLD_ERR,OK,NOT_OK,OK,OK,2026-12-17 裁决 OK（撤回 R1 的 GOLD_ERR）：本地重执行 gold=6；加 transactions_1k 月份条件=0；transactions_1k 共 1000 行仅落在 2012-08-23…26，yearmonth 的 201209 有 12894 行，题面 “September 2012” 只能经 yearmonth 月度记录落地，gold 读法为数据约束下唯一非空合理解释，不满足 GOLD_ERR 的“可指出语义冲突”。R2 判 OK 与此一致。
+v2_0de19c6a22a1,financial,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 8 行逐值相同。
+v2_158a6118bc93,formula_1,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 14 行逐值相同。
+v2_160b12c4b37f,formula_1,ROUND,clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：本地去 ROUND 重执行 10 行逐值相同（秒列源为毫秒串，ROUND(3) 数值惰性）；R2 的 OTHER 属文本层保守标注。
+v2_1a6d26964e8b,financial,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 4 行逐值相同（金额源 0.1 精度）。
+v2_25b6278cb5e7,museum_visit,ROUND,clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去全部 ROUND 重执行，2 行仅题面点名的占比列变化，total_spent 列不变（340.88），额外 ROUND(2) 数值惰性。
+v2_59b22aa7d5b9,financial,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 10 行逐值相同（金额列源精度下 ROUND(2) 惰性）。
+v2_6aa4d4435b7e,formula_1,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 5 行逐值相同。
+v2_6e3c53124717,financial,ROUND,clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 16 行逐值相同（金额源 0.1 精度）。
+v2_afc681e09559,financial,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 5 行逐值相同。
+v2_c35b40a77e6e,financial,ROUND,clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去全部 ROUND 重执行，8 行仅题面点名的“与总体均值差”列变化，未点名的 avg_max_loan 列不变（额外 ROUND(2) 数值惰性），不构成额外精度选择。
+v2_c6b7a3bcf17e,california_schools,ROUND,clue,OK,OTHER,OK,NOT_OK,UNDER,2026-12-17 裁决 UNDER（采纳 R2，改 R1）：去全部 ROUND 重执行，28 行中题面未点名的两个 SAT 均值列发生变化（如 1312.516→1312.52、1714.333→1714.33）；题面对这两列小数位无规定，属任意精度约定。
+v2_cdaaca7ceab4,formula_1,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1，修正依据）：去 ROUND 后 95.257→95.2569467、26.48→26.4799467，说明 ROUND(3) 并非数值恒等，而是与 FastestLapTime 源毫秒精度及题面 “in seconds” 对齐（Q2=Y），仍属 OK。
+v2_ec3aae152e78,financial,ROUND,clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 8 行逐值相同（金额源 0.1 精度，ROUND(2) 惰性）。
+v2_f2e8db61ca0d,formula_1,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 3 行逐值相同。
+v2_ff76cd86946a,financial,ROUND,no_clue,OK,OTHER,OK,NOT_OK,OK,2026-12-17 裁决 OK（维持 R1）：去 ROUND 重执行 10 行逐值相同。

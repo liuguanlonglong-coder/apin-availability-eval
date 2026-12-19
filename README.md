@@ -4,34 +4,34 @@ Code and reproducibility materials for the manuscript
 
 > **Availability-Aware Evaluation of LLM-Based Multi-Source SQL Composition:
 > Protocol Sensitivity and Repeated-Run Evidence**
-> (under review; manuscript version V35, 18 December 2026)
+> (under review)
 
 This repository is the code-and-metadata companion. The complete data archive
 (frozen task frame, cached gold results, 10 main runs, 6 exploratory runs,
 per-cell records, audit worksheets, analysis outputs and the manuscript source)
-is deposited on Zenodo: **DOI to be inserted after the deposit is created**
-(`10.5281/zenodo.XXXXXXX`). If you downloaded the Zenodo archive, it already
+is deposited on Zenodo: **https://doi.org/10.5281/zenodo.25387062**. If you downloaded the Zenodo archive, it already
 contains everything listed under "Repository layout" and the `runs_p5/` folder.
 
 ## What is here
 
 | Path | Content |
 |---|---|
-| `p5/` | Protocol scripts (frame census, evaluation, analysis, audits, `protocol_card.py`), small audit worksheets and manifests |
+| `p5/` | Protocol scripts (frame census, evaluation, analysis, audits, `protocol_card.py`), the frozen frame (`p5_inputs.jsonl`), audit worksheets, verification outputs and manifests |
 | `p2/p2_config.json` | Frozen protocol configuration (A2) |
 | `p2/*.py` | Prompt templates, parser and runner used by the frozen configuration |
 | `*.py` | Core evaluator (`metrics_v2.py`) and supporting modules |
-| `docs/` | Artifact map (A1–L19), E1 positioning-matrix basis, C1–C4 boundary-case register |
+| `docs/` | Artifact map (A1–L22), E1 positioning-matrix basis, C1–C4 boundary-case register |
 | `examples/` | F1 input and expected output (`protocol_card_sample.csv`, `protocol_card_sample.expected.json`) |
-| `manuscript/manuscript_v1.docx` | Manuscript V35 (for reference; not part of the formal review submission) |
+| `paper_source/` | Markdown sources of the manuscript, build scripts (`assemble.py`, `md2html.py`, `make_scheme_figs.py`, `make_figs.py`, `postprocess.py`) and figures |
+| `manuscript/manuscript_v1.docx` | Manuscript (Liu Guanlong; for reference; not part of the formal review submission) |
+| `manuscript/Supplementary_Material.docx` | Supplementary Material (for reference; not part of the formal review submission) |
 | `SHA256SUMS.txt` | SHA-256 of every file in this package |
 
 In the Zenodo archive, `runs_p5/` additionally holds the ten main run
 directories (`p5_census_*`) and six exploratory run directories (`e2_*`,
 `e5_*`), each with `predictions.jsonl`, `run_log.jsonl`, `run_manifest.json`,
-`run_summary.json`, `exec/`, `parsed/` and `raw/`; `paper_source/` holds the
-Markdown sources and build scripts; `p5/` additionally holds all analysis and
-audit JSON files.
+`run_summary.json`, `exec/`, `parsed/` and `raw/`; `p5/` additionally holds all
+analysis and audit JSON files.
 
 ## Quick start (no model calls)
 
@@ -66,8 +66,8 @@ the manuscript (`requirements.txt`).
    `p5/artifact_manifest.json` (Manifest v1) and
    `p5/artifact_manifest_v2.json` (Manifest v2 extension) give the full hashes.
 
-3. **Rebuild the manuscript** (optional; needs the Zenodo archive which has
-   `paper_source/` and the Markdown section files):
+3. **Rebuild the manuscript** (optional; uses the Markdown section files and
+   build scripts in `paper_source/`; no model calls are needed):
 
    ```bash
    python paper_source/build/assemble.py
@@ -99,7 +99,7 @@ the manuscript (`requirements.txt`).
 |---|---|---|
 | A1 | `p5/p5_inputs.jsonl` | Frozen 180-task frame (SHA-256 `1d995d29…`) |
 | A2 | `p2/p2_config.json` | Frozen protocol configuration (SHA-256 `617c7be1…`) |
-| B1–B4 | `p5/gold_audit_review_r1.csv`, `gold_audit_review_r2.csv`, `gold_audit_adjudication.csv`, `gold_audit_worksheet.csv` | Four gold-audit worksheets (two blinded reviewers, adjudication, merged worksheet); companion `gold_audit_results.jsonl` |
+| B1–B5 | `p5/gold_audit_review_r1.csv`, `gold_audit_review_r2.csv`, `gold_audit_adjudication.csv`, `gold_audit_worksheet.csv`, `gold_audit_disagreements_16.csv` | Pre-adjudication reviewer sheets (B1, B2; B2 is a shorthand record), item-level adjudication record (B3, the only file with final labels), merged worksheet (B4), and the 16 binary disagreements with both verdicts and adjudication notes (B5); companion `gold_audit_results.jsonl` |
 | C1–C4 | see `docs/C1_C4_boundary_cases.md` | Named boundary cases (replay timing cell, 750-row capped task, gold output-shape case, timeout-flag boundary records) |
 | D1 | `p5/_final_verify.py` (SHA-256 `3a271261…`) | Independent recomputation of ladder, bounds, decisions, ρ |
 | D2 | `p5/_final_verify_comparator.py` (SHA-256 `a5296038…`) | Comparator-label recomputation |
@@ -107,10 +107,13 @@ the manuscript (`requirements.txt`).
 | E1 | `docs/E1_positioning_matrix_basis.md` | Positioning-matrix basis |
 | F1 | `p5/protocol_card.py` (SHA-256 `198ed7c9…`) | Reference implementation of the Box 1 comparison procedure |
 | L19 | `p5/_audit_l19_column_width.py` (SHA-256 `ecb08875…`) | Post-hoc read-only comparator output-width diagnostic; output `_audit_l19_column_width.json` |
+| L20 | `p5/_audit_l20_comparator_width.py`; `p5/_audit_l20_gate_summary.py` | Width-unified comparator re-execution (4,507 U-available cells); outputs `_audit_l20_cells.json`, `_audit_l20_comparator_width.json`, `_audit_l20_gate_summary.json` |
+| L21 | `p5/_audit_l21_gold_raw.py` | Raw-file re-derivation of the Gold audit (B1–B5); output `_audit_l21_gold_raw.json` |
+| L22 | `p5/_audit_l22_oracle.py` | Permutation-oracle verification of L20's comparator; outputs `_audit_l22_oracle.json`, `_audit_l22_width7_cells.json` |
 
 Full file hashes: `p5/artifact_manifest.json` (Manifest v1, 17 scripts and the
 frozen inputs / main-run key files), `p5/artifact_manifest_v2.json` (D1–D3, F1,
-L19 and their outputs) and `SHA256SUMS.txt` (everything in this package).
+L19–L22 and their outputs) and `SHA256SUMS.txt` (everything in this package).
 
 ## Portability notes
 
@@ -127,14 +130,10 @@ longer matches its listed hash. The archived outputs are not affected.
 
 Use `CITATION.cff` or cite the manuscript and the Zenodo deposit:
 
-> APIN Authors (2026). *Availability-Aware Evaluation of LLM-Based Multi-Source
+> Liu Guanlong (2026). *Availability-Aware Evaluation of LLM-Based Multi-Source
 > SQL Composition: Protocol Sensitivity and Repeated-Run Evidence* (Version
-> 1.0.0) [Data set / Software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
-
-Replace `APIN Authors`, the repository URL and the DOI placeholder before
-public release (see `DEPOSIT_NOTES.md` in the deposit workspace).
+> 1.0.0) [Data set / Software]. Zenodo. https://doi.org/10.5281/zenodo.25387062
 
 ## Contact
 
-Corresponding author (e-mail and affiliation to be inserted in the manuscript
-and in `CITATION.cff`).
+Corresponding author: Liu Guanlong, Department of Information Engineering, Linyi Vocational University of Science and Technology, Linyi, Shandong 276025, China. E-mail: liuguanlong@lyvust.edu.cn. ORCID: https://orcid.org/0009-0008-5671-0294.

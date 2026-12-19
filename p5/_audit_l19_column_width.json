@@ -1,0 +1,90 @@
+{
+  "diagnostic": "L19 comparator output-width exposure (read-only)",
+  "mapping_assertion": "each per-cell dump reproduces L2 and L4 of its run",
+  "gold_width_distribution": {
+    "1": 3,
+    "2": 8,
+    "3": 26,
+    "4": 35,
+    "5": 26,
+    "6": 21,
+    "7": 20,
+    "8": 16,
+    "9": 6,
+    "10": 4,
+    "11": 3,
+    "12": 4,
+    "13": 3,
+    "14": 3,
+    "16": 1,
+    "20": 1
+  },
+  "tasks_le6": 119,
+  "tasks_gt6": 61,
+  "max_gold_width": 20,
+  "by_band": {
+    "gt6": {
+      "cells": 1830,
+      "available": 1526,
+      "exact": 152
+    },
+    "le6": {
+      "cells": 3570,
+      "available": 2981,
+      "exact": 1328
+    }
+  },
+  "note": "For gt6 tasks perm6 never attempts column permutation; EXACT there requires canonical multiset equality without permutation. The frozen per-cell dumps record the coarse comparator verdict but not the reason flag, so permutation-rescued EXACT cells cannot be counted without re-execution and are not claimed here.",
+  "run_check": {
+    "S1-r1": {
+      "cells": 540,
+      "L2": 512,
+      "L4": 187
+    },
+    "S1-r2": {
+      "cells": 540,
+      "L2": 517,
+      "L4": 182
+    },
+    "S1-r3": {
+      "cells": 540,
+      "L2": 513,
+      "L4": 175
+    },
+    "S1-NT-r1": {
+      "cells": 540,
+      "L2": 138,
+      "L4": 58
+    },
+    "S1-NT-r2": {
+      "cells": 540,
+      "L2": 131,
+      "L4": 47
+    },
+    "S2-r1": {
+      "cells": 540,
+      "L2": 540,
+      "L4": 128
+    },
+    "S2-r2": {
+      "cells": 540,
+      "L2": 536,
+      "L4": 134
+    },
+    "S3-r1": {
+      "cells": 540,
+      "L2": 540,
+      "L4": 186
+    },
+    "S3-r2": {
+      "cells": 540,
+      "L2": 540,
+      "L4": 192
+    },
+    "S3-r3": {
+      "cells": 540,
+      "L2": 540,
+      "L4": 191
+    }
+  }
+}

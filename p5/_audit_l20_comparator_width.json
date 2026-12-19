@@ -1,0 +1,1505 @@
+{
+  "diagnostic": "L20 comparator width sensitivity under unified column-permutation rule (read-only)",
+  "method": "Re-executes frozen generated SQL for all u=1 cells (180 tasks x 3 arms x 10 runs) with the p5_eval_fast bounded rules (20 s, row cap = gold rows) and compares the same rows under perm6 (frozen), perm_all (exact column-permutation matching at any width via bipartite perfect matching on column value-multisets) and strict (no permutation).",
+  "reproduction": {
+    "u_cells_reexecuted": 4507,
+    "frozen_label_mismatches_vs_perm6": 7,
+    "mismatch_details": [
+      {
+        "run": "S1-r1",
+        "sid": "v2_d31031fbfa65",
+        "arm": "B_no_constraint_aligned",
+        "band": "gt6",
+        "frozen_y": 1,
+        "frozen_ag": "EXACT",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S1-r3",
+        "sid": "v2_d31031fbfa65",
+        "arm": "C_no_constraint_no_retry",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "ROWCOUNT_ONLY",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S2-r1",
+        "sid": "v2_d31031fbfa65",
+        "arm": "A_full_constraint",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "ROWCOUNT_ONLY",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S2-r1",
+        "sid": "v2_d31031fbfa65",
+        "arm": "C_no_constraint_no_retry",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "ROWCOUNT_ONLY",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S2-r2",
+        "sid": "v2_d31031fbfa65",
+        "arm": "C_no_constraint_no_retry",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "ROWCOUNT_ONLY",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S3-r1",
+        "sid": "v2_33c5db4e3b67",
+        "arm": "B_no_constraint_aligned",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "ROWCOUNT_ONLY",
+        "frozen_flag": null,
+        "re_y6": 0,
+        "re_ag6": "EXEC_ERROR",
+        "status": "exec_error"
+      },
+      {
+        "run": "S3-r2",
+        "sid": "v2_84a559b23884",
+        "arm": "C_no_constraint_no_retry",
+        "band": "gt6",
+        "frozen_y": 0,
+        "frozen_ag": "EXEC_ERROR",
+        "frozen_flag": "__TIMEOUT_20s__",
+        "re_y6": 0,
+        "re_ag6": "ROWCOUNT_ONLY",
+        "status": "compared"
+      }
+    ]
+  },
+  "by_band": {
+    "le6": {
+      "u_cells_frozen": 2981,
+      "reproducible": 2981,
+      "rowcap": 84,
+      "exec_error": 77,
+      "compared": 2820,
+      "exact_frozen": 1328,
+      "exact_perm6_reexec": 1328,
+      "exact_perm_all": 1328,
+      "exact_strict": 1287,
+      "perm6_rescued_vs_strict": 41,
+      "unified_added_vs_perm6": 0,
+      "unified_lost_vs_perm6": 0,
+      "too_many": 0
+    },
+    "gt6": {
+      "u_cells_frozen": 1526,
+      "reproducible": 1519,
+      "rowcap": 47,
+      "exec_error": 87,
+      "compared": 1385,
+      "exact_frozen": 151,
+      "exact_perm6_reexec": 151,
+      "exact_perm_all": 194,
+      "exact_strict": 151,
+      "perm6_rescued_vs_strict": 0,
+      "unified_added_vs_perm6": 43,
+      "unified_lost_vs_perm6": 0,
+      "too_many": 0
+    }
+  },
+  "unified_added_cells": 43,
+  "unified_added_tasks": 4,
+  "unified_added_by_task": {
+    "v2_56b37ab66e2a": {
+      "band": "gt6",
+      "cells": 24
+    },
+    "v2_5d4f94b3ec91": {
+      "band": "gt6",
+      "cells": 14
+    },
+    "v2_949b88503607": {
+      "band": "gt6",
+      "cells": 3
+    },
+    "v2_dd5f9744febc": {
+      "band": "gt6",
+      "cells": 2
+    }
+  },
+  "unified_lost_cells": 0,
+  "perm6_dependent_narrow_cells": 41,
+  "perm6_dependent_narrow_tasks": 7,
+  "unified_added_by_run_arm": {
+    "S1-NT-r2|B_no_constraint_aligned": 1,
+    "S1-r1|A_full_constraint": 1,
+    "S1-r1|B_no_constraint_aligned": 2,
+    "S1-r1|C_no_constraint_no_retry": 2,
+    "S1-r2|A_full_constraint": 2,
+    "S1-r2|B_no_constraint_aligned": 2,
+    "S1-r2|C_no_constraint_no_retry": 2,
+    "S1-r3|A_full_constraint": 1,
+    "S1-r3|B_no_constraint_aligned": 1,
+    "S1-r3|C_no_constraint_no_retry": 2,
+    "S2-r1|A_full_constraint": 1,
+    "S2-r1|B_no_constraint_aligned": 1,
+    "S2-r1|C_no_constraint_no_retry": 2,
+    "S2-r2|A_full_constraint": 1,
+    "S2-r2|B_no_constraint_aligned": 1,
+    "S2-r2|C_no_constraint_no_retry": 2,
+    "S3-r1|A_full_constraint": 3,
+    "S3-r1|B_no_constraint_aligned": 1,
+    "S3-r1|C_no_constraint_no_retry": 3,
+    "S3-r2|A_full_constraint": 4,
+    "S3-r2|B_no_constraint_aligned": 2,
+    "S3-r3|A_full_constraint": 2,
+    "S3-r3|B_no_constraint_aligned": 3,
+    "S3-r3|C_no_constraint_no_retry": 1
+  },
+  "unified_added_details": [
+    {
+      "run": "S1-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r1",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r1",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-r3",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S1-NT-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r1",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S2-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_949b88503607",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "run": "S3-r1",
+      "sid": "v2_949b88503607",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_949b88503607",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "run": "S3-r2",
+      "sid": "v2_dd5f9744febc",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_56b37ab66e2a",
+      "arm": "C_no_constraint_no_retry",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "A_full_constraint",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_5d4f94b3ec91",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    {
+      "run": "S3-r3",
+      "sid": "v2_dd5f9744febc",
+      "arm": "B_no_constraint_aligned",
+      "gold_width": 7,
+      "gen_width": 7,
+      "perm": [
+        1,
+        2,
+        3,
+        0,
+        5,
+        4,
+        6
+      ]
+    }
+  ],
+  "nondeterministic_cells": 7,
+  "gt6_by_width": {
+    "7": {
+      "reproducible": 502,
+      "exact_frozen": 77,
+      "exact_all": 120,
+      "added": 43
+    },
+    "8": {
+      "reproducible": 404,
+      "exact_frozen": 55,
+      "exact_all": 55,
+      "added": 0
+    },
+    "9": {
+      "reproducible": 149,
+      "exact_frozen": 7,
+      "exact_all": 7,
+      "added": 0
+    },
+    "10": {
+      "reproducible": 99,
+      "exact_frozen": 0,
+      "exact_all": 0,
+      "added": 0
+    },
+    "11": {
+      "reproducible": 75,
+      "exact_frozen": 10,
+      "exact_all": 10,
+      "added": 0
+    },
+    "12": {
+      "reproducible": 95,
+      "exact_frozen": 1,
+      "exact_all": 1,
+      "added": 0
+    },
+    "13": {
+      "reproducible": 71,
+      "exact_frozen": 1,
+      "exact_all": 1,
+      "added": 0
+    },
+    "14": {
+      "reproducible": 77,
+      "exact_frozen": 0,
+      "exact_all": 0,
+      "added": 0
+    },
+    "16": {
+      "reproducible": 24,
+      "exact_frozen": 0,
+      "exact_all": 0,
+      "added": 0
+    },
+    "20": {
+      "reproducible": 23,
+      "exact_frozen": 0,
+      "exact_all": 0,
+      "added": 0
+    }
+  },
+  "verdicts_by_run_pair": [
+    {
+      "run": "S1-r1",
+      "pair": "A-B",
+      "verdict6": "DIR+",
+      "verdict_all": "UNDET",
+      "verdict_strict": "DIR+",
+      "delta6": 6,
+      "delta_all": 5,
+      "delta_strict": 6,
+      "delta_minus": 3,
+      "lo6": 1,
+      "hi6": 11,
+      "lo_all": 0,
+      "hi_all": 10
+    },
+    {
+      "run": "S1-r1",
+      "pair": "A-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 14,
+      "delta_all": 13,
+      "delta_strict": 15,
+      "delta_minus": 14,
+      "lo6": -4,
+      "hi6": 19,
+      "lo_all": -5,
+      "hi_all": 18
+    },
+    {
+      "run": "S1-r1",
+      "pair": "B-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 8,
+      "delta_all": 8,
+      "delta_strict": 9,
+      "delta_minus": 15,
+      "lo6": -10,
+      "hi6": 13,
+      "lo_all": -10,
+      "hi_all": 13
+    },
+    {
+      "run": "S1-r2",
+      "pair": "A-B",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 0,
+      "delta_all": 0,
+      "delta_strict": -1,
+      "delta_minus": 3,
+      "lo6": -5,
+      "hi6": 5,
+      "lo_all": -5,
+      "hi_all": 5
+    },
+    {
+      "run": "S1-r2",
+      "pair": "A-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 4,
+      "delta_all": 4,
+      "delta_strict": 4,
+      "delta_minus": 10,
+      "lo6": -9,
+      "hi6": 9,
+      "lo_all": -9,
+      "hi_all": 9
+    },
+    {
+      "run": "S1-r2",
+      "pair": "B-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 4,
+      "delta_all": 4,
+      "delta_strict": 5,
+      "delta_minus": 10,
+      "lo6": -9,
+      "hi6": 9,
+      "lo_all": -9,
+      "hi_all": 9
+    },
+    {
+      "run": "S1-r3",
+      "pair": "A-B",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": -1,
+      "delta_all": -1,
+      "delta_strict": -2,
+      "delta_minus": 4,
+      "lo6": -5,
+      "hi6": 2,
+      "lo_all": -5,
+      "hi_all": 2
+    },
+    {
+      "run": "S1-r3",
+      "pair": "A-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 6,
+      "delta_all": 5,
+      "delta_strict": 5,
+      "delta_minus": 18,
+      "lo6": -14,
+      "hi6": 9,
+      "lo_all": -15,
+      "hi_all": 8
+    },
+    {
+      "run": "S1-r3",
+      "pair": "B-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 7,
+      "delta_all": 6,
+      "delta_strict": 7,
+      "delta_minus": 17,
+      "lo6": -13,
+      "hi6": 11,
+      "lo_all": -14,
+      "hi_all": 10
+    },
+    {
+      "run": "S1-NT-r1",
+      "pair": "A-B",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": -11,
+      "delta_all": -11,
+      "delta_strict": -11,
+      "delta_minus": 18,
+      "lo6": -139,
+      "hi6": 121,
+      "lo_all": -139,
+      "hi_all": 121
+    },
+    {
+      "run": "S1-NT-r1",
+      "pair": "A-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 1,
+      "delta_all": 1,
+      "delta_strict": 0,
+      "delta_minus": 27,
+      "lo6": -141,
+      "hi6": 133,
+      "lo_all": -141,
+      "hi_all": 133
+    },
+    {
+      "run": "S1-NT-r1",
+      "pair": "B-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 12,
+      "delta_all": 12,
+      "delta_strict": 11,
+      "delta_minus": 23,
+      "lo6": -130,
+      "hi6": 140,
+      "lo_all": -130,
+      "hi_all": 140
+    },
+    {
+      "run": "S1-NT-r2",
+      "pair": "A-B",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": -3,
+      "delta_all": -4,
+      "delta_strict": -3,
+      "delta_minus": 25,
+      "lo6": -136,
+      "hi6": 128,
+      "lo_all": -137,
+      "hi_all": 127
+    },
+    {
+      "run": "S1-NT-r2",
+      "pair": "A-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 1,
+      "delta_all": 1,
+      "delta_strict": 1,
+      "delta_minus": 30,
+      "lo6": -144,
+      "hi6": 132,
+      "lo_all": -144,
+      "hi_all": 132
+    },
+    {
+      "run": "S1-NT-r2",
+      "pair": "B-C",
+      "verdict6": "UNDET",
+      "verdict_all": "UNDET",
+      "verdict_strict": "UNDET",
+      "delta6": 4,
+      "delta_all": 5,
+      "delta_strict": 4,
+      "delta_minus": 18,
+      "lo6": -141,
+      "hi6": 137,
+      "lo_all": -140,
+      "hi_all": 138
+    },
+    {
+      "run": "S2-r1",
+      "pair": "A-B",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -1,
+      "delta_all": -1,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": -1,
+      "hi6": -1,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S2-r1",
+      "pair": "A-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -1,
+      "delta_all": -2,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": -1,
+      "hi6": -1,
+      "lo_all": -2,
+      "hi_all": -2
+    },
+    {
+      "run": "S2-r1",
+      "pair": "B-C",
+      "verdict6": "POINT0",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT0",
+      "delta6": 0,
+      "delta_all": -1,
+      "delta_strict": 0,
+      "delta_minus": 0,
+      "lo6": 0,
+      "hi6": 0,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S2-r2",
+      "pair": "A-B",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -2,
+      "delta_all": -2,
+      "delta_strict": -3,
+      "delta_minus": 0,
+      "lo6": -2,
+      "hi6": -2,
+      "lo_all": -2,
+      "hi_all": -2
+    },
+    {
+      "run": "S2-r2",
+      "pair": "A-C",
+      "verdict6": "DIR-",
+      "verdict_all": "DIR-",
+      "verdict_strict": "DIR-",
+      "delta6": -3,
+      "delta_all": -4,
+      "delta_strict": -2,
+      "delta_minus": 4,
+      "lo6": -7,
+      "hi6": -3,
+      "lo_all": -8,
+      "hi_all": -4
+    },
+    {
+      "run": "S2-r2",
+      "pair": "B-C",
+      "verdict6": "DIR-",
+      "verdict_all": "DIR-",
+      "verdict_strict": "UNDET",
+      "delta6": -1,
+      "delta_all": -2,
+      "delta_strict": 1,
+      "delta_minus": 4,
+      "lo6": -5,
+      "hi6": -1,
+      "lo_all": -6,
+      "hi_all": -2
+    },
+    {
+      "run": "S3-r1",
+      "pair": "A-B",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -4,
+      "delta_all": -2,
+      "delta_strict": -4,
+      "delta_minus": 0,
+      "lo6": -4,
+      "hi6": -4,
+      "lo_all": -2,
+      "hi_all": -2
+    },
+    {
+      "run": "S3-r1",
+      "pair": "A-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -2,
+      "delta_all": -2,
+      "delta_strict": -2,
+      "delta_minus": 0,
+      "lo6": -2,
+      "hi6": -2,
+      "lo_all": -2,
+      "hi_all": -2
+    },
+    {
+      "run": "S3-r1",
+      "pair": "B-C",
+      "verdict6": "POINT+",
+      "verdict_all": "POINT0",
+      "verdict_strict": "POINT+",
+      "delta6": 2,
+      "delta_all": 0,
+      "delta_strict": 2,
+      "delta_minus": 0,
+      "lo6": 2,
+      "hi6": 2,
+      "lo_all": 0,
+      "hi_all": 0
+    },
+    {
+      "run": "S3-r2",
+      "pair": "A-B",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -11,
+      "delta_all": -9,
+      "delta_strict": -10,
+      "delta_minus": 0,
+      "lo6": -11,
+      "hi6": -11,
+      "lo_all": -9,
+      "hi_all": -9
+    },
+    {
+      "run": "S3-r2",
+      "pair": "A-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT+",
+      "verdict_strict": "POINT-",
+      "delta6": -1,
+      "delta_all": 3,
+      "delta_strict": -2,
+      "delta_minus": 0,
+      "lo6": -1,
+      "hi6": -1,
+      "lo_all": 3,
+      "hi_all": 3
+    },
+    {
+      "run": "S3-r2",
+      "pair": "B-C",
+      "verdict6": "POINT+",
+      "verdict_all": "POINT+",
+      "verdict_strict": "POINT+",
+      "delta6": 10,
+      "delta_all": 12,
+      "delta_strict": 8,
+      "delta_minus": 0,
+      "lo6": 10,
+      "hi6": 10,
+      "lo_all": 12,
+      "hi_all": 12
+    },
+    {
+      "run": "S3-r3",
+      "pair": "A-B",
+      "verdict6": "POINT0",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": 0,
+      "delta_all": -1,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": 0,
+      "hi6": 0,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S3-r3",
+      "pair": "A-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": -2,
+      "delta_all": -1,
+      "delta_strict": -2,
+      "delta_minus": 0,
+      "lo6": -2,
+      "hi6": -2,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S3-r3",
+      "pair": "B-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT0",
+      "verdict_strict": "POINT-",
+      "delta6": -2,
+      "delta_all": 0,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": -2,
+      "hi6": -2,
+      "lo_all": 0,
+      "hi_all": 0
+    }
+  ],
+  "verdicts_changed_unified": [
+    {
+      "run": "S1-r1",
+      "pair": "A-B",
+      "verdict6": "DIR+",
+      "verdict_all": "UNDET",
+      "verdict_strict": "DIR+",
+      "delta6": 6,
+      "delta_all": 5,
+      "delta_strict": 6,
+      "delta_minus": 3,
+      "lo6": 1,
+      "hi6": 11,
+      "lo_all": 0,
+      "hi_all": 10
+    },
+    {
+      "run": "S2-r1",
+      "pair": "B-C",
+      "verdict6": "POINT0",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT0",
+      "delta6": 0,
+      "delta_all": -1,
+      "delta_strict": 0,
+      "delta_minus": 0,
+      "lo6": 0,
+      "hi6": 0,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S3-r1",
+      "pair": "B-C",
+      "verdict6": "POINT+",
+      "verdict_all": "POINT0",
+      "verdict_strict": "POINT+",
+      "delta6": 2,
+      "delta_all": 0,
+      "delta_strict": 2,
+      "delta_minus": 0,
+      "lo6": 2,
+      "hi6": 2,
+      "lo_all": 0,
+      "hi_all": 0
+    },
+    {
+      "run": "S3-r2",
+      "pair": "A-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT+",
+      "verdict_strict": "POINT-",
+      "delta6": -1,
+      "delta_all": 3,
+      "delta_strict": -2,
+      "delta_minus": 0,
+      "lo6": -1,
+      "hi6": -1,
+      "lo_all": 3,
+      "hi_all": 3
+    },
+    {
+      "run": "S3-r3",
+      "pair": "A-B",
+      "verdict6": "POINT0",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": 0,
+      "delta_all": -1,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": 0,
+      "hi6": 0,
+      "lo_all": -1,
+      "hi_all": -1
+    },
+    {
+      "run": "S3-r3",
+      "pair": "B-C",
+      "verdict6": "POINT-",
+      "verdict_all": "POINT0",
+      "verdict_strict": "POINT-",
+      "delta6": -2,
+      "delta_all": 0,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": -2,
+      "hi6": -2,
+      "lo_all": 0,
+      "hi_all": 0
+    }
+  ],
+  "verdicts_changed_strict": [
+    {
+      "run": "S2-r2",
+      "pair": "B-C",
+      "verdict6": "DIR-",
+      "verdict_all": "DIR-",
+      "verdict_strict": "UNDET",
+      "delta6": -1,
+      "delta_all": -2,
+      "delta_strict": 1,
+      "delta_minus": 4,
+      "lo6": -5,
+      "hi6": -1,
+      "lo_all": -6,
+      "hi_all": -2
+    },
+    {
+      "run": "S3-r3",
+      "pair": "A-B",
+      "verdict6": "POINT0",
+      "verdict_all": "POINT-",
+      "verdict_strict": "POINT-",
+      "delta6": 0,
+      "delta_all": -1,
+      "delta_strict": -1,
+      "delta_minus": 0,
+      "lo6": 0,
+      "hi6": 0,
+      "lo_all": -1,
+      "hi_all": -1
+    }
+  ],
+  "note": "EXACT under the unified rule means column-permutation-invariant multiset equality, still without column names or semantics. This audit measures comparator effects on the frozen cells; it does not certify that permutation-invariant equality is the semantically correct gold criterion."
+}

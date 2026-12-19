@@ -1,0 +1,159 @@
+{
+  "config_id": "P2-IMPL-CFG-01",
+  "created_at": "2026-12-14T16:12:22+08:00",
+  "stage": "P2-IMPLEMENT-01（实现冻结；run_status=not_run；未调用模型）",
+  "target_protocols": [
+    "P2-ABLATION-PROTO-01",
+    "AM-P2-01",
+    "AM-P2-02"
+  ],
+  "data": {
+    "source": "exp2_inputs.jsonl（36 任务，只读，不重标注）",
+    "n_tasks": 36,
+    "unit": "task",
+    "inputs_sha256": "e47c97b9529e50f862ee041180a345857b5627754f8587b89d88a13d1fdff3a3",
+    "gold_read_only": true
+  },
+  "arms": {
+    "A_full_constraint": {
+      "constraint_layer": true,
+      "retry": true,
+      "role": "完整方法（主比较 first）"
+    },
+    "B_no_constraint_aligned": {
+      "constraint_layer": false,
+      "retry": true,
+      "role": "去约束层+输出对齐（主比较 second；与 A 同 retry）"
+    },
+    "C_no_constraint_no_retry": {
+      "constraint_layer": false,
+      "retry": false,
+      "role": "机制对照（去约束层、无 retry；用于输出修复贡献 B vs C）"
+    }
+  },
+  "execution": {
+    "model": "deepseek-flash",
+    "model_version_label": "DeepSeek-V4.1-Flash-1017",
+    "model_version_status": "declared（请求侧声明，非服务端验证版本）",
+    "max_tokens": 16384,
+    "temperature": 0.0,
+    "stream": false,
+    "timeout_seconds": 300,
+    "endpoint_path": "/chat/completions",
+    "n_messages": 2,
+    "pricing_configured": false,
+    "cost_usd_policy": "null",
+    "source": "沿用 EXP2 formal_config_freeze.json；三臂共用同一 provider 实例与参数"
+  },
+  "retry_policy": {
+    "A_full_constraint": {
+      "policy_id": "RETRY-ALIGNED",
+      "max_retry": 1,
+      "max_calls_per_task": 2,
+      "trigger": "统一 parser 判 category != valid_sql（输出可用性未达成）",
+      "retry_prompt": "same_prompt_resend（同一 prompt 原样重发，不引入修复指令）",
+      "first_answer_preserved": true
+    },
+    "B_no_constraint_aligned": {
+      "policy_id": "RETRY-ALIGNED",
+      "max_retry": 1,
+      "max_calls_per_task": 2,
+      "trigger": "统一 parser 判 category != valid_sql（输出可用性未达成）",
+      "retry_prompt": "same_prompt_resend（同一 prompt 原样重发，不引入修复指令）",
+      "first_answer_preserved": true
+    },
+    "C_no_constraint_no_retry": {
+      "policy_id": "NO-RETRY",
+      "max_retry": 0,
+      "max_calls_per_task": 1,
+      "trigger": "none（不重试）",
+      "retry_prompt": "none",
+      "first_answer_preserved": true
+    },
+    "freeze_note": "重试次数/触发条件/重试提示词/调用预算全部在此冻结；A 与 B 的 retry_policy 除 policy_id 标签外逐字相同；C 无 retry。"
+  },
+  "unified_output": {
+    "parser": "p2/p2_parser.py（单一解析器，不按 arm/method 分支）",
+    "core_keys": [
+      "requirements",
+      "evidence_units",
+      "coverage",
+      "composition_plan",
+      "decision",
+      "generated_sql"
+    ],
+    "categories": [
+      "valid_sql",
+      "empty_sql",
+      "parse_failed",
+      "undetermined"
+    ],
+    "output_contract_sha256": "cf1b42e23566e9fd379829d215316a3d664fbc5526bc4464ee49a19edd8fa058",
+    "note": "三臂输出契约骨架逐字相同、含约束层字段；约束层字段不属于 usability 判定核心键。"
+  },
+  "prompt": {
+    "payload_builder": "复用 EXP2 prompts.build_payload（schema/问题/来源逐字一致）",
+    "base_task_sha256": "2c20cda72482aab817fdecfbe3dcaa4455fed5997ebf3f11519c171f1eaff172",
+    "constraint_layer_sha256": "c488b37370e3f393ecf5cd76c8f923d95a70cf96a35cb58de996b4d9585f170d",
+    "instruction_sha256": {
+      "A_full_constraint": "4947cd204c15d6f8265e01f3a6f1a6dd179d291292dd7a13c7292a2b4b095bfe",
+      "B_no_constraint_aligned": "9547a184dcc549aefc49aa5ec77b61a0418343d03c86911979e68195b0d586c5",
+      "C_no_constraint_no_retry": "9547a184dcc549aefc49aa5ec77b61a0418343d03c86911979e68195b0d586c5"
+    },
+    "single_factor_rule": "A vs B 唯一差异是约束层段落；B 无 M2 专属边界说明；B/C 提示词逐字相同。"
+  },
+  "output_usability_gate": {
+    "metric": "U_arm = usability=1 任务数 / 36（任务级）",
+    "usability_def": "统一 parser 判 category == valid_sql（非空有效 SQL）",
+    "tolerance": 0.027777777777777776,
+    "tolerance_approx_pct": 2.78,
+    "gate_pass": "|U_A - U_B| <= 1/36 才允许把 A-B 差异解释为约束层增量",
+    "gate_fail": "超门槛只能报综合效应并单列 B-C",
+    "role": "任务级操作性匹配标准，不是统计学等效性检验",
+    "separation": "输出可用性（valid_sql）与执行成功性（exec_fail）分开；exec_fail 不并入 U。"
+  },
+  "statistics": {
+    "unit": "task(36)",
+    "primary": "A vs B（配对 McNemar 精确检验，EX）",
+    "secondary": [
+      "B vs C",
+      "A vs C"
+    ],
+    "multiple_comparison": "Holm（预先确定，alpha=0.05）",
+    "metrics": [
+      "EX",
+      "有效输出率",
+      "ACSR",
+      "coverage",
+      "CVR",
+      "逐任务 A/B/C 组合",
+      "配对检验",
+      "失败类型明细"
+    ],
+    "acsr_coverage_guard": "条件性 ACSR 仅在 coverage 可比时解释，不得因弃答抬高而误读。"
+  },
+  "claim_rules": {
+    "allowed": [
+      "gate 通过且 A 优于 B：当前受控条件下存在约束层增量贡献的证据",
+      "gate 通过但 A/B 无明显差异：未观察到明确的约束层增量贡献",
+      "gate 未通过：只能报告综合表现差异"
+    ],
+    "banned": [
+      "输出门槛通过即证明统计等效",
+      "gate 未通过仍把 A-B 归因于约束层",
+      "把“未观察到增量”写成“已证明无作用”",
+      "P2 正面结果外推到真实项目（P1 外部有效性仍未建立）"
+    ]
+  },
+  "exp2_frozen_hashes": {
+    "prompts.py": "387da9c6d35b572ffe9c6534ee2860123030efbf542381bd0b0a6269d4a2b162",
+    "parse_output.py": "43fbc110711ac73e96c0c6a054282f5ccfbb5c7ed9b9ee821584f81ae225ecd3",
+    "run_exp2.py": "fa8c7f0bbf7005c7638f4b6bbe67676ef759f88d78069f6a6ba39455e49913fa",
+    "analysis.py": "31f64e6895d995e81c456aec5da11d2cada3168303dd3a9ca3c77db9c3fd7446",
+    "metrics_v2.py": "1f568ec54e3de5f327fd80954215423c9f69a2da7bb549a78ecef2394af6868a",
+    "providers.py": "2429e564863ca45ecf31d7590df087820d5ffb5bf327960e652d88330893f842",
+    "protocol_config.json": "bc41d523d63b4d9e326aeac0f4c16a0957cef89afa76b94e88b25ad4b24ac539",
+    "exp2_inputs.jsonl": "e47c97b9529e50f862ee041180a345857b5627754f8587b89d88a13d1fdff3a3"
+  },
+  "run_status": "not_run"
+}

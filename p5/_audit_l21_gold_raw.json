@@ -1,0 +1,139 @@
+{
+  "diagnostic": "L21 Gold-audit raw-file evidence audit (read-only)",
+  "files": {
+    "worksheet": {
+      "name": "gold_audit_worksheet.csv",
+      "bytes": 401393,
+      "sha256": "c6c4b5c869c5df5e94b937cb8720ac9948b4abc93a036869d553ad31ba445087"
+    },
+    "review_r1": {
+      "name": "gold_audit_review_r1.csv",
+      "bytes": 348558,
+      "sha256": "af7252b247750628b2542c56a5b35d9b2cd2d66dc4a2587bf248af5a7b0e6dbc"
+    },
+    "review_r2": {
+      "name": "gold_audit_review_r2.csv",
+      "bytes": 378493,
+      "sha256": "5862a2c4049813f171f9732c8820b0f61a4e2eafd54b44caad59847cdab822c9"
+    },
+    "adjudication": {
+      "name": "gold_audit_adjudication.csv",
+      "bytes": 411129,
+      "sha256": "2db1864ccdc58030ff014962126d305335156c8e39a837a93e4f704060f8b97b"
+    }
+  },
+  "rows": {
+    "worksheet": 180,
+    "review_r1": 180,
+    "review_r2": 180,
+    "adjudication": 180
+  },
+  "same_sample_ids_all_files": true,
+  "unique_ids": true,
+  "r1_verdict_counts": {
+    "UNDER": 106,
+    "OK": 73,
+    "GOLD_ERR": 1
+  },
+  "r2_verdict_counts": {
+    "OTHER": 121,
+    "OK": 59
+  },
+  "group_counts": {
+    "ROUND": 131,
+    "NO_ROUND": 49
+  },
+  "r2_q4_counts": {
+    "U": 180
+  },
+  "binary_2x2": {
+    "r1_OK_r2_OK": 58,
+    "r1_OK_r2_notOK": 15,
+    "r1_notOK_r2_OK": 1,
+    "r1_notOK_r2_notOK": 106,
+    "agreement": 164,
+    "agreement_rate": 0.9111,
+    "expected_agreement": 0.5325,
+    "cohen_kappa": 0.81,
+    "disagreements": 16,
+    "disagreement_types": {
+      "OK vs OTHER": 15,
+      "GOLD_ERR vs OK": 1
+    }
+  },
+  "adjudicated_final": {
+    "counts": {
+      "UNDER": 107,
+      "OK": 73
+    },
+    "round_group": {
+      "UNDER": 107,
+      "OK": 24
+    },
+    "no_round_group": {
+      "OK": 49
+    }
+  },
+  "final_differs_from_r1": [
+    {
+      "sample_id": "v2_c6b7a3bcf17e",
+      "r1": "OK",
+      "final": "UNDER"
+    },
+    {
+      "sample_id": "v2_8c52f674cdd7",
+      "r1": "GOLD_ERR",
+      "final": "OK"
+    }
+  ],
+  "worksheet_matches_raw": {
+    "reviewer1_verdict": 0,
+    "reviewer2_verdict": 0,
+    "adjudication": 0
+  },
+  "adjudication_file_reviewer_columns_match_raw": {
+    "reviewer1": 0,
+    "reviewer2": 0
+  },
+  "adjudication_notes": {
+    "disagreements": 16,
+    "with_reexecution_language": 16,
+    "missing_reexecution_language": []
+  },
+  "r1_inert_ok": {
+    "total_ok": 73,
+    "ok_notes_claiming_inert_or_source_precision": 14,
+    "ok_verdicts_resting_on_result_values_or_source_precision": 12,
+    "ids_result_value_based": [
+      "v2_0de19c6a22a1",
+      "v2_158a6118bc93",
+      "v2_160b12c4b37f",
+      "v2_1a6d26964e8b",
+      "v2_59b22aa7d5b9",
+      "v2_6aa4d4435b7e",
+      "v2_6e3c53124717",
+      "v2_afc681e09559",
+      "v2_cdaaca7ceab4",
+      "v2_ec3aae152e78",
+      "v2_f2e8db61ca0d",
+      "v2_ff76cd86946a"
+    ],
+    "ids_explicit_question_rounding": [
+      "v2_25b6278cb5e7",
+      "v2_51f6469fb43e"
+    ]
+  },
+  "checks": {
+    "r1_counts": true,
+    "final_counts": true,
+    "round_group": true,
+    "no_round_group": true,
+    "agreement_164": true,
+    "kappa_0.810": true,
+    "disagreements_16": true,
+    "r2_q4_all_unable": true,
+    "worksheet_consistent": true
+  },
+  "all_checks_pass": true,
+  "note": "Re-derived from the four raw CSV files only; the sheet is a census of all 180 gold queries. R2 answered Q4 \"unable to judge\" on all 180 cases, so Q4 enters no label. The 12 R1 OK notes with no rounding cue in the question text rest on source precision / gold result values, matching the manuscript claim."
+}

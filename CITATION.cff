@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the manuscript and the archived release."
+title: "Availability-Aware Evaluation of LLM-Based Multi-Source SQL Composition: Protocol Sensitivity and Repeated-Run Evidence"
+type: software
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: "Liu"
+    given-names: "Guanlong"
+    affiliation: "Department of Information Engineering, Linyi Vocational University of Science and Technology, Linyi, Shandong 276025, China"
+    email: "liuguanlong@lyvust.edu.cn"
+    orcid: "https://orcid.org/0009-0008-5671-0294"
+repository-code: "https://github.com/liuguanlonglong-coder/apin-availability-eval"
+url: "https://doi.org/10.5281/zenodo.25387062"
+keywords:
+  - text-to-SQL
+  - multi-source SQL composition
+  - availability
+  - partial identification
+  - reproducibility
+  - protocol
+preferred-citation:
+  type: article
+  title: "Availability-Aware Evaluation of LLM-Based Multi-Source SQL Composition: Protocol Sensitivity and Repeated-Run Evidence"
+  authors:
+    - family-names: "Liu"
+      given-names: "Guanlong"
+      affiliation: "Department of Information Engineering, Linyi Vocational University of Science and Technology, Linyi, Shandong 276025, China"
+      orcid: "https://orcid.org/0009-0008-5671-0294"
+  year: 2026
+  status: submitted

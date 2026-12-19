@@ -1,0 +1,32 @@
+{
+  "n": 180,
+  "cells": {
+    "c": 172,
+    "d": 3,
+    "e": 3,
+    "z": 2
+  },
+  "u_X": 175,
+  "u_Y": 175,
+  "S_X": 88,
+  "S_Y": 82,
+  "Delta_obs": 6,
+  "I_T": [
+    1,
+    11
+  ],
+  "W": 10,
+  "decision": "DIR+",
+  "rho": 1,
+  "pool": 88,
+  "card": {
+    "n": 180,
+    "Delta_obs": 6,
+    "U_X": 175,
+    "U_Y": 175,
+    "retry_budget": "3",
+    "comparator": "perm6",
+    "gate": "U",
+    "gold_convention": "round-in-gold"
+  }
+}

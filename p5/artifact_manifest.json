@@ -1,0 +1,696 @@
+{
+ "core": [
+  {
+   "path": "p5/p5_inputs.jsonl",
+   "exists": true,
+   "bytes": 2091969,
+   "sha256": "1d995d297f373f477aa2ed054ec50ed086bbfcb3bc34045e4e026670d2d0d4d1"
+  },
+  {
+   "path": "p2/p2_config.json",
+   "exists": true,
+   "bytes": 6674,
+   "sha256": "617c7be1a36b9277a1151a2c42ddcf2b56b9810ea691db2170aa0b4c4616dad4"
+  },
+  {
+   "path": "p5/gold_cache_p5.json",
+   "exists": true,
+   "bytes": 104474,
+   "sha256": "1f6f4b94d4f0e2327f6cd0b824ba7995bbcd02e8fa81250596c72abc96beba43"
+  },
+  {
+   "path": "p5/e5_inputs_near_miss31.jsonl",
+   "exists": true,
+   "bytes": 426032,
+   "sha256": "3059e6d95c1e0e79b3929fe21958626b7022bad66152a748211bfff8b27a0a54"
+  },
+  {
+   "path": "p5/p5_frame_manifest.json",
+   "exists": true,
+   "bytes": 1747,
+   "sha256": "3c206e36088ab677d94afaaf67d00a236d656f42c718330eba60b60d669244c8"
+  },
+  {
+   "path": "p5/_audit_review_fixes.json",
+   "exists": true,
+   "bytes": 46952,
+   "sha256": "4b0cbc4ccb01f53ac3bca96e4a5fc77a0d0fd7d7a239a199475619a0e79643fd"
+  },
+  {
+   "path": "p5/_audit_ladder_rev20.json",
+   "exists": true,
+   "bytes": 1648,
+   "sha256": "48da6b5765abeb588fdd27c7088098b74ea3101e8ff23e9b90e813a4b12f7f9b"
+  }
+ ],
+ "runs": {
+  "S1_run1": [
+   {
+    "path": "runs_p5/p5_census_flash_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2576,
+    "sha256": "ab8a4fe541c584edeed3f53594cc906bad93ed9f47aca3b1706203677b912b5f"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 4118867,
+    "sha256": "5712394275e25fd65d24568688084b615bddc61218c9ac3205bcc59db24e4160"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 383312,
+    "sha256": "440027bc7f0febf9aaa2bab638e9e73c57f9aaec03f2404f913b8eabff21f2e2"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_01/run_summary.json",
+    "exists": true,
+    "bytes": 544,
+    "sha256": "b52848220871bf4f43df65ce9d6cde14e412bfb8ceaff7de2acae2f09d1c5438"
+   },
+   {
+    "path": "p5/p5_analysis_flash_01.json",
+    "exists": true,
+    "bytes": 6571,
+    "sha256": "dd3cdd40c71a95db231abf4862a361b0358377604c27e218cfb0cdc49f623b23"
+   },
+   {
+    "path": "p5/_cells_s1_run1.json",
+    "exists": true,
+    "bytes": 75149,
+    "sha256": "334fb044661a5a03d0a3ab69e21f035626d50a43b7b281cf602c5d8f24205400"
+   }
+  ],
+  "S1_rep2": [
+   {
+    "path": "runs_p5/p5_census_flash_rep2/run_manifest.json",
+    "exists": true,
+    "bytes": 2554,
+    "sha256": "31b3dc09a32c22d49a503dd4f1a5bc8d18ce9fde10eaec7ef31f2e8fa10e70f4"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep2/predictions.jsonl",
+    "exists": true,
+    "bytes": 4127162,
+    "sha256": "e8f7be7580155ac988ab254c3a99158c4a3869b137919146522adc76ca54ef14"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep2/run_log.jsonl",
+    "exists": true,
+    "bytes": 384242,
+    "sha256": "8dd033360493316f82eebd693eece4aa6550cc330bb5e3ceb4d398fa96582987"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep2/run_summary.json",
+    "exists": true,
+    "bytes": 522,
+    "sha256": "a197f53d77599f5505a33071d8c7ccbdd31191730f09e87f7b5e017cfc4eb8ee"
+   },
+   {
+    "path": "p5/p5_analysis_flash_rep2.json",
+    "exists": true,
+    "bytes": 6517,
+    "sha256": "2a3dd341198476b076534a22824d5ed91e241273084054679391bdaf01d265ff"
+   },
+   {
+    "path": "p5/_cells_rep2.json",
+    "exists": true,
+    "bytes": 63982,
+    "sha256": "5cf2d4e644b9d633a13be1d18d713f2cbd3dfbe9ac9e231817ff2f0d2f279522"
+   }
+  ],
+  "S1_rep3": [
+   {
+    "path": "runs_p5/p5_census_flash_rep3/run_manifest.json",
+    "exists": true,
+    "bytes": 2579,
+    "sha256": "f4c6895ed25e78dd8634ea27b8c430831dac24612d98c4bdd6aab731c91a0969"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep3/predictions.jsonl",
+    "exists": true,
+    "bytes": 4137574,
+    "sha256": "8ca682d9d8ae0aa01260701a359abf679e0c45fdc88bddaa4bfc40f571cfee5f"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep3/run_log.jsonl",
+    "exists": true,
+    "bytes": 384234,
+    "sha256": "c62d3f03b5f9b82de91fd6272561a5a9021aa7bbc976a7cbb5b03080e39910d8"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_rep3/run_summary.json",
+    "exists": true,
+    "bytes": 546,
+    "sha256": "ccaf312a3c05fcfb6cd5c0b6dba40dd562fb320ccd52c6b1a386731d63fb0f42"
+   },
+   {
+    "path": "p5/p5_analysis_flash_rep3.json",
+    "exists": true,
+    "bytes": 6386,
+    "sha256": "c970e631e26100ee48fb5303ee172463be33bbc190d4219545f6e51aa4f905cc"
+   },
+   {
+    "path": "p5/_cells_rep3.json",
+    "exists": true,
+    "bytes": 63970,
+    "sha256": "b303660e3b55c150360aed84ca0f356b42f1671a94ef5da526f75100e7f25462"
+   }
+  ],
+  "S1NT_1": [
+   {
+    "path": "runs_p5/p5_census_flash_nothink_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2617,
+    "sha256": "c2b988c04d1aba783e41ecdd0be32638898cf315a784845a9fd444ec7668bd2a"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 2531188,
+    "sha256": "0a5b42addbea894f59b3769d3f919883212614a1fe65fe3408a1d9c9298ea22b"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 397636,
+    "sha256": "4cd22257388c16534c6d7c8b4200c9640aa69bcefdfde70b74be2ad987b73f16"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_01/run_summary.json",
+    "exists": true,
+    "bytes": 526,
+    "sha256": "1a15ce78c610c2b893597e4d898e84c232a8546bb98c2d095efd97ee64a07324"
+   },
+   {
+    "path": "p5/p5_analysis_flash_nothink_01.json",
+    "exists": true,
+    "bytes": 5598,
+    "sha256": "e2bae292a58a8da036c3ebc7d3d97da00c9678501ed8d71c19d161abcb2f7f4a"
+   },
+   {
+    "path": "p5/_cells_nothink1_v2.json",
+    "exists": true,
+    "bytes": 75700,
+    "sha256": "9fd8fa393ba1e87cedd58532558461e7da2f782c717e9c9c8b9a06a5cab74780"
+   }
+  ],
+  "S1NT_2": [
+   {
+    "path": "runs_p5/p5_census_flash_nothink_rep2/run_manifest.json",
+    "exists": true,
+    "bytes": 2621,
+    "sha256": "fd59893a2a66b8a5e8a4349b0fe3ae5b3b635bcda0549fd0d93e9ad9ab7cf526"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_rep2/predictions.jsonl",
+    "exists": true,
+    "bytes": 2517229,
+    "sha256": "74ecee5dd0b8380793ab56d726091204ccd41c50505a9a689fcccdc31f61dd81"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_rep2/run_log.jsonl",
+    "exists": true,
+    "bytes": 397724,
+    "sha256": "2db1390aa5cae292688a2aae1ccd8b704e898c38c31c5600564a2888dd432c24"
+   },
+   {
+    "path": "runs_p5/p5_census_flash_nothink_rep2/run_summary.json",
+    "exists": true,
+    "bytes": 528,
+    "sha256": "1e3c4c66aa7e1808c44630820331bca6166d53ec1d0e07c21ab540847491c650"
+   },
+   {
+    "path": "p5/p5_analysis_flash_nothink_rep2.json",
+    "exists": true,
+    "bytes": 6048,
+    "sha256": "8b04fa640c034522719ebee506f9a5d948db5dd728e3298e97f8f1abaf80132c"
+   },
+   {
+    "path": "p5/_cells_nothink2_v2.json",
+    "exists": true,
+    "bytes": 75808,
+    "sha256": "c591165a7141e5d268de1d845a777ef5c385b2eead9b20d9fec66868924da772"
+   }
+  ],
+  "S2_run1": [
+   {
+    "path": "runs_p5/p5_census_qwen37plus_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2539,
+    "sha256": "d06248f5419f36dd35958e52468ea93f096a87464cbc3440b56153622cd24df9"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 2653610,
+    "sha256": "18901a89498c03fb2490c4b9a1343d5542086fbb301e76ed8a535fd1d79c3602"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 375970,
+    "sha256": "70c895e98c0dd8301be6e8f7178802028d0b69e5c7d9796394c72fa80d4aa87d"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_01/run_summary.json",
+    "exists": true,
+    "bytes": 450,
+    "sha256": "a971ecf3b835e7a675366e61145718baa49acdf93352e42280a762225c87d898"
+   },
+   {
+    "path": "p5/p5_analysis_qwen37plus_01.json",
+    "exists": true,
+    "bytes": 9156,
+    "sha256": "16ad59f9fd0dfa362c8223006b550910f6da188e77293da2c05b7136b61071ca"
+   },
+   {
+    "path": "p5/_cells_qwen_run1.json",
+    "exists": true,
+    "bytes": 77525,
+    "sha256": "a5e668f5ab2fecf05551a809c417990cf0385df8bc21d9f0cbefe70050b3bebe"
+   }
+  ],
+  "S2_rep2": [
+   {
+    "path": "runs_p5/p5_census_qwen37plus_rep2/run_manifest.json",
+    "exists": true,
+    "bytes": 2593,
+    "sha256": "1ae3cd4c0c3dab9baf229a3ed7a5af10870bcc7fee26ff74c61ffc39b4d1fc4c"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_rep2/predictions.jsonl",
+    "exists": true,
+    "bytes": 2642310,
+    "sha256": "a67e9f9e212475c6388483e18bef1a72d1d1a707c2261312b55097aaf9246ed7"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_rep2/run_log.jsonl",
+    "exists": true,
+    "bytes": 375965,
+    "sha256": "7e296404838571bd72ae47664d2244ac23fbd6e29d171cab8c598bced22d4931"
+   },
+   {
+    "path": "runs_p5/p5_census_qwen37plus_rep2/run_summary.json",
+    "exists": true,
+    "bytes": 498,
+    "sha256": "04d267ee82c8c1596e702be0e8e3266d15316bcbfffc19333a2462d967dfa4cf"
+   },
+   {
+    "path": "p5/p5_analysis_qwen37plus_rep2.json",
+    "exists": true,
+    "bytes": 8832,
+    "sha256": "ea0c4603ce5724b284989c02539a8825550bd7255b9cfd880d8cead22f6c4ba2"
+   },
+   {
+    "path": "p5/_cells_qwen_run2.json",
+    "exists": true,
+    "bytes": 77272,
+    "sha256": "19aa04394655e2ebb2c5e0e4bd4027f125602406ad3472f0f723f4bf34ccbcc6"
+   }
+  ],
+  "S3_run1": [
+   {
+    "path": "runs_p5/p5_census_glm53flash_02/run_manifest.json",
+    "exists": true,
+    "bytes": 2575,
+    "sha256": "5077bbe675a1e90f2a764034dde81df2fe75f5ac8c2b24ff993b3a3f78c3fd54"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_02/predictions.jsonl",
+    "exists": true,
+    "bytes": 2373107,
+    "sha256": "537ad7fe8a8f5ee7eef8c317886bafec858cc45738c33a3ea12a5caf2e9d9fbe"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_02/run_log.jsonl",
+    "exists": true,
+    "bytes": 395665,
+    "sha256": "b2e44a662aa31e2141ce05528db9996087ac8be5ef3067e900e50566ccf8800e"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_02/run_summary.json",
+    "exists": true,
+    "bytes": 451,
+    "sha256": "fc6e66d4cc31e32fa8729f7e16fa8f0ae435f136303038d60597537535398afb"
+   },
+   {
+    "path": "p5/p5_analysis_glm53flash_02.json",
+    "exists": true,
+    "bytes": 8186,
+    "sha256": "b415cffccd8a433e79eaf80daee792ec4baf528baf8552c28fd9e2a57365675f"
+   },
+   {
+    "path": "p5/_cells_glm_run1.json",
+    "exists": true,
+    "bytes": 76995,
+    "sha256": "6a8b5a0e13b0e1d80b0d4e73c83460382d201341f35aaa86aa244630cded3014"
+   }
+  ],
+  "S3_rep2": [
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep2/run_manifest.json",
+    "exists": true,
+    "bytes": 2580,
+    "sha256": "bae6bc1a89b136b24f4646cb3706515a26c52b7245fe65cae0f0b0eba39cd609"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep2/predictions.jsonl",
+    "exists": true,
+    "bytes": 2364271,
+    "sha256": "01bcf38b51d8c276d4233ef2ec2be5affebbbc8967951614313494d50557e619"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep2/run_log.jsonl",
+    "exists": true,
+    "bytes": 395657,
+    "sha256": "1466fd4d57becbd3531df5f420ce3852ae85daecbd967021d482565c49a5e129"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep2/run_summary.json",
+    "exists": true,
+    "bytes": 454,
+    "sha256": "d529eb27a0ee1fe75e1eeafde76e2c20b29275790501f93781539b94c40c3de2"
+   },
+   {
+    "path": "p5/p5_analysis_glm53flash_rep2.json",
+    "exists": true,
+    "bytes": 9675,
+    "sha256": "c2962194f7986de434abac71740eccd54862b538605b1f62ef8491597f70fb48"
+   },
+   {
+    "path": "p5/_cells_glm_run2.json",
+    "exists": true,
+    "bytes": 78285,
+    "sha256": "b15a2ec3fc1a6143ce2837f5a15ecf91edc0c891a099addb7698e68612cb6fec"
+   }
+  ],
+  "S3_rep3": [
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep3/run_manifest.json",
+    "exists": true,
+    "bytes": 2579,
+    "sha256": "6daa1b838214b7dc5f0584f6c89dce76dcd6919d6796cd667f41651de24b7cf8"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep3/predictions.jsonl",
+    "exists": true,
+    "bytes": 2365701,
+    "sha256": "af4821635cec9d2249fc06a7bb61136097c8138079ac11624a4daf702bc63108"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep3/run_log.jsonl",
+    "exists": true,
+    "bytes": 395590,
+    "sha256": "f78b3faba47fc6746a15a0e5be95220fc1f9d54f756585bf41bc8da7e5a93063"
+   },
+   {
+    "path": "runs_p5/p5_census_glm53flash_rep3/run_summary.json",
+    "exists": true,
+    "bytes": 453,
+    "sha256": "1de06771346f9ab48c89986bcc7ed9f188b6a629729563932c34ad9be31e453d"
+   },
+   {
+    "path": "p5/p5_analysis_glm53flash_rep3.json",
+    "exists": true,
+    "bytes": 8382,
+    "sha256": "d8f3fddbc6f8e88bcb370d3a4cac74483a4cd985944e0868354c7868ac4e0868"
+   },
+   {
+    "path": "p5/_cells_glm_run3.json",
+    "exists": true,
+    "bytes": 77208,
+    "sha256": "2222b79ac28951913dc9a6640f66347f23e9041d1b291b6e6837b7d774f8a027"
+   }
+  ]
+ },
+ "extra_runs": {
+  "e2_baseline_01": [
+   {
+    "path": "runs_p5/e2_baseline_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2451,
+    "sha256": "d5c32ed9d10ee59053a41dbce4b6204dcd5a25e3f81cfb4b03655c4d88d1499a"
+   },
+   {
+    "path": "runs_p5/e2_baseline_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 244961,
+    "sha256": "d35ab2112b5502018d8c9333baf45dfb39d23b5720c3e068cf5fda30f9cd92f6"
+   },
+   {
+    "path": "runs_p5/e2_baseline_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 44291,
+    "sha256": "000ba302c32c0f333f9468cc1a185f891a1f4716b736c0b3fc6ffd30d1207daf"
+   }
+  ],
+  "e2_forced_answer_01": [
+   {
+    "path": "runs_p5/e2_forced_answer_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2436,
+    "sha256": "33ac7cc5760f698795d78da63fc690fd26d41c7bda4d12ddcf5a7f529c93af05"
+   },
+   {
+    "path": "runs_p5/e2_forced_answer_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 311822,
+    "sha256": "56a7e4e27ac686fe002b4883fe16239f5a6bcfcbd9261a2f65223d933be68ee5"
+   },
+   {
+    "path": "runs_p5/e2_forced_answer_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 44281,
+    "sha256": "cc3700784e1d514682723a2af31edf851892e3159a6130b8a94a06da1ce3610b"
+   }
+  ],
+  "e2_forced_answer_02": [
+   {
+    "path": "runs_p5/e2_forced_answer_02/run_manifest.json",
+    "exists": true,
+    "bytes": 2437,
+    "sha256": "d9c1588bc562962e35e5a31eec56ef7e167cca9ce253d327440d9cd92013eb66"
+   },
+   {
+    "path": "runs_p5/e2_forced_answer_02/predictions.jsonl",
+    "exists": true,
+    "bytes": 316106,
+    "sha256": "16a0faedecc7e1e075e305b8cff947c3b98b31122aea806e771254241b19e8c6"
+   },
+   {
+    "path": "runs_p5/e2_forced_answer_02/run_log.jsonl",
+    "exists": true,
+    "bytes": 44279,
+    "sha256": "9db21c334b5e3bae1a76326a92f64514ba3fdb53b3d1de9bf70faab7b3cb8e5a"
+   }
+  ],
+  "e5_precision_hint_01": [
+   {
+    "path": "runs_p5/e5_precision_hint_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2385,
+    "sha256": "bc34487424b3098d95a4a911937f49adcdb154383f7fabe227373fdc09648d09"
+   },
+   {
+    "path": "runs_p5/e5_precision_hint_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 239497,
+    "sha256": "21b4f88f828e75ce7d430d695d9c7bc77be1018233388cd42cb4db70f0af6288"
+   },
+   {
+    "path": "runs_p5/e5_precision_hint_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 22104,
+    "sha256": "e99d631132b8e65e1ebe82af8524e85d32816a7280e298033c6f49327df9ff5c"
+   }
+  ],
+  "e5_precision_hint_02": [
+   {
+    "path": "runs_p5/e5_precision_hint_02/run_manifest.json",
+    "exists": true,
+    "bytes": 2385,
+    "sha256": "5342dc49cec4a9683ad1d91280349f2399d187a081790b124ea63727a791f526"
+   },
+   {
+    "path": "runs_p5/e5_precision_hint_02/predictions.jsonl",
+    "exists": true,
+    "bytes": 245121,
+    "sha256": "3f2b3b1024ca3712e5bc885b5c51a18ed3f145d30f11c7f9bda535f6b92cb53c"
+   },
+   {
+    "path": "runs_p5/e5_precision_hint_02/run_log.jsonl",
+    "exists": true,
+    "bytes": 22105,
+    "sha256": "e2d2db2be2a6b448074f5f6a95e7705bac04b1f7b24f4d053aa1e4e1eacde9d1"
+   }
+  ],
+  "e5_control_hint_01": [
+   {
+    "path": "runs_p5/e5_control_hint_01/run_manifest.json",
+    "exists": true,
+    "bytes": 2404,
+    "sha256": "bb13175be0a7befae29132db32304ae85f8998d7b73fd10b7d3a62a68ee2393b"
+   },
+   {
+    "path": "runs_p5/e5_control_hint_01/predictions.jsonl",
+    "exists": true,
+    "bytes": 218865,
+    "sha256": "e40cd69dbecfd15f76582b159a22a7054d6f34f47e50c4e831248f5f78ab5a9a"
+   },
+   {
+    "path": "runs_p5/e5_control_hint_01/run_log.jsonl",
+    "exists": true,
+    "bytes": 22107,
+    "sha256": "db5c244ec3828ae560e455c3234f00c49e2a137784187f9be9e1f4a4791ab0b6"
+   }
+  ]
+ },
+ "scripts": [
+  {
+   "path": "metrics_v2.py",
+   "exists": true,
+   "bytes": 39790,
+   "sha256": "1f568ec54e3de5f327fd80954215423c9f69a2da7bb549a78ecef2394af6868a"
+  },
+  {
+   "path": "p5/p5_eval_fast.py",
+   "exists": true,
+   "bytes": 10117,
+   "sha256": "e618331eaab4641c4f82bb578f45910b75abfdcd289c8af9e3b26d003a68e7d2"
+  },
+  {
+   "path": "p5/_probe_radius.py",
+   "exists": true,
+   "bytes": 6628,
+   "sha256": "301ae8a3ba0222850a5c7211df90fd028deac4e1ab52a3409d322de724a9ca6b"
+  },
+  {
+   "path": "p5/_probe_radius_real.py",
+   "exists": true,
+   "bytes": 3305,
+   "sha256": "ef75e6360239c0f9cd5c6fc63ebd808f863d87b59fbe45603ef9192ddd332373"
+  },
+  {
+   "path": "p5/_probe_radius_verify.py",
+   "exists": true,
+   "bytes": 3631,
+   "sha256": "64697a1bd86ff327c4c0be49c986d3db01244f6f217ad0ccebda7b5b7862dd5c"
+  },
+  {
+   "path": "p5/_probe_comparator_clean.py",
+   "exists": true,
+   "bytes": 3696,
+   "sha256": "8547559c1ea46ccc59be83e37568addbb04b299bfabb6fe788053c0274c2f289"
+  },
+  {
+   "path": "p5/_probe_noretry.py",
+   "exists": true,
+   "bytes": 4317,
+   "sha256": "f391816f06e48c0493f03b9356a26343149e3d1a98b70a0005795de87d793d61"
+  },
+  {
+   "path": "p5/_probe_oracle_fast.py",
+   "exists": true,
+   "bytes": 3242,
+   "sha256": "aa2490e228ccff04cdf0239f07a7f34ec2de0b2e6932bf00b81bdccd904de48c"
+  },
+  {
+   "path": "p5/_audit_l14_16.py",
+   "exists": true,
+   "bytes": 6559,
+   "sha256": "bf96ed75636962281e0c7ad9754aeb3e3a0da940ceabf9b48c5cca52dc8fd0d2"
+  },
+  {
+   "path": "p5/_audit_review_fixes.py",
+   "exists": true,
+   "bytes": 10376,
+   "sha256": "b08f04cb71e09e382070254a035b9cdac3c7326f046feaf3cd6e56835f2f80bf"
+  },
+  {
+   "path": "p5/_make_ladder_rev20.py",
+   "exists": true,
+   "bytes": 3676,
+   "sha256": "71d5240c8286b9e8efb5117edf71a2c3bf0bb6b83f003cb8d32fab25caa1c52c"
+  },
+  {
+   "path": "p5/_make_gold_audit_worksheet.py",
+   "exists": true,
+   "bytes": 5159,
+   "sha256": "03d4b92c6863ac0eb76f52bbfd8c3b2450f17001768813ad3a3a8dee1986c4c4"
+  },
+  {
+   "path": "p5/_make_artifact_manifest.py",
+   "exists": true,
+   "bytes": 4819,
+   "sha256": "3d380bf25f88296fc31a48cc28eac1c60b1fdc91c32834a8fc4cfb69ba810797"
+  },
+  {
+   "path": "p5/_probe_radius_independent.py",
+   "exists": true,
+   "bytes": 11499,
+   "sha256": "014387db10f3b49999a9f2dbc9fc06521a548b256ad45d2d0648e53456d52625"
+  },
+  {
+   "path": "p5/_audit_truncation_comparator.py",
+   "exists": true,
+   "bytes": 12852,
+   "sha256": "bd95148ab359ee71618fe557f07f27f285147a063273b100e688a276f7b01afa"
+  },
+  {
+   "path": "p5/_audit_round_identity.py",
+   "exists": true,
+   "bytes": 3829,
+   "sha256": "174db40326b03de0dcab73d3308f68e3ea258901902dfb15d2c8979739f5b733"
+  },
+  {
+   "path": "p5/_audit_l13_stratified.py",
+   "exists": true,
+   "bytes": 8176,
+   "sha256": "012dea2358546daf9b9fb68a7cefa0dd46f571e8a0fe84a36c57c03c0ac1fa19"
+  }
+ ],
+ "exec_rows_cap": {
+  "S1_run1": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S1_rep2": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S1_rep3": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S1NT_1": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S1NT_2": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S2_run1": {
+   "exec_files": 540,
+   "rows_truncated": 4
+  },
+  "S2_rep2": {
+   "exec_files": 540,
+   "rows_truncated": 2
+  },
+  "S3_run1": {
+   "exec_files": 540,
+   "rows_truncated": 4
+  },
+  "S3_rep2": {
+   "exec_files": 540,
+   "rows_truncated": 3
+  },
+  "S3_rep3": {
+   "exec_files": 540,
+   "rows_truncated": 4
+  }
+ }
+}

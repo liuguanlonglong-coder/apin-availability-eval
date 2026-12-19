@@ -1,0 +1,2713 @@
+{
+  "diagnostic": "L20b gate-level verdicts under three comparator rules (read-only)",
+  "gates": {
+    "U": {
+      "frozen": {
+        "all30": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 14,
+            "POINT-": 9,
+            "POINT0": 2,
+            "DIR-": 2,
+            "POINT+": 2
+          },
+          "decidable": 16
+        },
+        "nonmixed20": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 9,
+            "POINT-": 5,
+            "POINT0": 2,
+            "DIR-": 1,
+            "POINT+": 2
+          },
+          "decidable": 11
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": 1,
+            "hi": 11,
+            "verdict": "DIR+",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 14,
+            "lo": -4,
+            "hi": 19,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -10,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -5,
+            "hi": 5,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -5,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 6,
+            "lo": -14,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -13,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -139,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -141,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -130,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -136,
+            "hi": 128,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -144,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -141,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": 0,
+            "hi": 0,
+            "verdict": "POINT0",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -7,
+            "hi": -3,
+            "verdict": "DIR-",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -5,
+            "hi": -1,
+            "verdict": "DIR-",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -4,
+            "hi": -4,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": 2,
+            "hi": 2,
+            "verdict": "POINT+",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -11,
+            "hi": -11,
+            "verdict": "POINT-",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 10,
+            "lo": 10,
+            "hi": 10,
+            "verdict": "POINT+",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": 0,
+            "hi": 0,
+            "verdict": "POINT0",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "unified": {
+        "all30": {
+          "counts": {
+            "UNDET": 15,
+            "POINT-": 9,
+            "DIR-": 2,
+            "POINT0": 2,
+            "POINT+": 2
+          },
+          "decidable": 15
+        },
+        "nonmixed20": {
+          "counts": {
+            "UNDET": 10,
+            "POINT-": 6,
+            "DIR-": 1,
+            "POINT0": 2,
+            "POINT+": 1
+          },
+          "decidable": 10
+        },
+        "rows": [
+          {
+            "delta": 5,
+            "lo": 0,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 13,
+            "lo": -5,
+            "hi": 18,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -10,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -5,
+            "hi": 5,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -5,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -15,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 6,
+            "lo": -14,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -139,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -141,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -130,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -137,
+            "hi": 127,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -144,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -140,
+            "hi": 138,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -8,
+            "hi": -4,
+            "verdict": "DIR-",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -6,
+            "hi": -2,
+            "verdict": "DIR-",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": 0,
+            "hi": 0,
+            "verdict": "POINT0",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -9,
+            "lo": -9,
+            "hi": -9,
+            "verdict": "POINT-",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 3,
+            "lo": 3,
+            "hi": 3,
+            "verdict": "POINT+",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": 12,
+            "hi": 12,
+            "verdict": "POINT+",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": 0,
+            "hi": 0,
+            "verdict": "POINT0",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "strict": {
+        "all30": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 15,
+            "POINT-": 10,
+            "POINT0": 1,
+            "DIR-": 1,
+            "POINT+": 2
+          },
+          "decidable": 15
+        },
+        "nonmixed20": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 10,
+            "POINT-": 6,
+            "POINT0": 1,
+            "POINT+": 2
+          },
+          "decidable": 10
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": 1,
+            "hi": 11,
+            "verdict": "DIR+",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 15,
+            "lo": -3,
+            "hi": 20,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 9,
+            "lo": -9,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -6,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -8,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -6,
+            "hi": 1,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -15,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -13,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -139,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -142,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 11,
+            "lo": -131,
+            "hi": 139,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -136,
+            "hi": 128,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -144,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -141,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": 0,
+            "hi": 0,
+            "verdict": "POINT0",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -3,
+            "hi": -3,
+            "verdict": "POINT-",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -6,
+            "hi": -2,
+            "verdict": "DIR-",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 1,
+            "lo": -3,
+            "hi": 1,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -4,
+            "hi": -4,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": 2,
+            "hi": 2,
+            "verdict": "POINT+",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -10,
+            "lo": -10,
+            "hi": -10,
+            "verdict": "POINT-",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": 8,
+            "hi": 8,
+            "verdict": "POINT+",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -2,
+            "hi": -2,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -1,
+            "hi": -1,
+            "verdict": "POINT-",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      }
+    },
+    "Up": {
+      "frozen": {
+        "all30": {
+          "counts": {
+            "UNDET": 30
+          },
+          "decidable": 0
+        },
+        "nonmixed20": {
+          "counts": {
+            "UNDET": 20
+          },
+          "decidable": 0
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": -6,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 14,
+            "lo": -12,
+            "hi": 22,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -18,
+            "hi": 20,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -11,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -16,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -16,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -11,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 6,
+            "lo": -20,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -19,
+            "hi": 17,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 123,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -142,
+            "hi": 135,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -131,
+            "hi": 141,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -139,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -147,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -144,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -17,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -21,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -20,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -23,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -21,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -12,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": -12,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -25,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -21,
+            "hi": 18,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 10,
+            "lo": -10,
+            "hi": 24,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -13,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "unified": {
+        "all30": {
+          "counts": {
+            "UNDET": 30
+          },
+          "decidable": 0
+        },
+        "nonmixed20": {
+          "counts": {
+            "UNDET": 20
+          },
+          "decidable": 0
+        },
+        "rows": [
+          {
+            "delta": 5,
+            "lo": -7,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 13,
+            "lo": -13,
+            "hi": 21,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -18,
+            "hi": 20,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -11,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -16,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -16,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -11,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -21,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 6,
+            "lo": -20,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 123,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -142,
+            "hi": 135,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -131,
+            "hi": 141,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -140,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -147,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -143,
+            "hi": 141,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -17,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -22,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -21,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -24,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -22,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -10,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -14,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -9,
+            "lo": -23,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 3,
+            "lo": -17,
+            "hi": 22,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -8,
+            "hi": 26,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -14,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -11,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -10,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "strict": {
+        "all30": {
+          "counts": {
+            "UNDET": 30
+          },
+          "decidable": 0
+        },
+        "nonmixed20": {
+          "counts": {
+            "UNDET": 20
+          },
+          "decidable": 0
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": -6,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 15,
+            "lo": -11,
+            "hi": 23,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 9,
+            "lo": -17,
+            "hi": 21,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -12,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -16,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -15,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -21,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -19,
+            "hi": 17,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 123,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -143,
+            "hi": 134,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 11,
+            "lo": -132,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -139,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -147,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -144,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -17,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -21,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -20,
+            "hi": 16,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -17,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -22,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 1,
+            "lo": -19,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -12,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": -12,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -10,
+            "lo": -24,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -22,
+            "hi": 17,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -12,
+            "hi": 22,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -14,
+            "hi": 15,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -11,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      }
+    },
+    "Upp": {
+      "frozen": {
+        "all30": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 29
+          },
+          "decidable": 1
+        },
+        "nonmixed20": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 19
+          },
+          "decidable": 1
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": 1,
+            "hi": 12,
+            "verdict": "DIR+",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 14,
+            "lo": -5,
+            "hi": 20,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -11,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -5,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -6,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 6,
+            "lo": -14,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -13,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -142,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -131,
+            "hi": 141,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -136,
+            "hi": 129,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -145,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -142,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -10,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -9,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -13,
+            "hi": 3,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -11,
+            "hi": 5,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": -8,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -22,
+            "hi": 0,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -15,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 10,
+            "lo": -4,
+            "hi": 21,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -8,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -8,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -8,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "unified": {
+        "all30": {
+          "counts": {
+            "UNDET": 30
+          },
+          "decidable": 0
+        },
+        "nonmixed20": {
+          "counts": {
+            "UNDET": 20
+          },
+          "decidable": 0
+        },
+        "rows": [
+          {
+            "delta": 5,
+            "lo": 0,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 13,
+            "lo": -6,
+            "hi": 19,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -11,
+            "hi": 13,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -5,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -6,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -15,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 6,
+            "lo": -14,
+            "hi": 11,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -142,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -131,
+            "hi": 141,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -137,
+            "hi": 128,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -145,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -141,
+            "hi": 138,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -11,
+            "hi": 3,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -10,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -14,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -6,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -10,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -9,
+            "lo": -20,
+            "hi": 2,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 3,
+            "lo": -11,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 12,
+            "lo": -2,
+            "hi": 23,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -9,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -7,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -6,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      },
+      "strict": {
+        "all30": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 29
+          },
+          "decidable": 1
+        },
+        "nonmixed20": {
+          "counts": {
+            "DIR+": 1,
+            "UNDET": 19
+          },
+          "decidable": 1
+        },
+        "rows": [
+          {
+            "delta": 6,
+            "lo": 1,
+            "hi": 12,
+            "verdict": "DIR+",
+            "run": "S1-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 15,
+            "lo": -4,
+            "hi": 21,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 9,
+            "lo": -10,
+            "hi": 14,
+            "verdict": "UNDET",
+            "run": "S1-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -6,
+            "hi": 5,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 4,
+            "lo": -9,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 5,
+            "lo": -8,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S1-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -7,
+            "hi": 1,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 5,
+            "lo": -15,
+            "hi": 8,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 7,
+            "lo": -13,
+            "hi": 12,
+            "verdict": "UNDET",
+            "run": "S1-r3",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -11,
+            "lo": -140,
+            "hi": 121,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 0,
+            "lo": -143,
+            "hi": 132,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 11,
+            "lo": -132,
+            "hi": 140,
+            "verdict": "UNDET",
+            "run": "S1-NT-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -136,
+            "hi": 129,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": 1,
+            "lo": -145,
+            "hi": 133,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 4,
+            "lo": -142,
+            "hi": 137,
+            "verdict": "UNDET",
+            "run": "S1-NT-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -10,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 0,
+            "lo": -9,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S2-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -3,
+            "lo": -9,
+            "hi": 3,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 1,
+            "lo": -9,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S2-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -4,
+            "lo": -8,
+            "hi": 4,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -12,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 2,
+            "lo": -8,
+            "hi": 6,
+            "verdict": "UNDET",
+            "run": "S3-r1",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -10,
+            "lo": -21,
+            "hi": 1,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -16,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": 8,
+            "lo": -6,
+            "hi": 19,
+            "verdict": "UNDET",
+            "run": "S3-r2",
+            "pair": "B-C",
+            "mixed": false
+          },
+          {
+            "delta": -1,
+            "lo": -9,
+            "hi": 10,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-B",
+            "mixed": false
+          },
+          {
+            "delta": -2,
+            "lo": -8,
+            "hi": 9,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "A-C",
+            "mixed": true
+          },
+          {
+            "delta": -1,
+            "lo": -7,
+            "hi": 7,
+            "verdict": "UNDET",
+            "run": "S3-r3",
+            "pair": "B-C",
+            "mixed": false
+          }
+        ]
+      }
+    }
+  },
+  "changed_vs_frozen": {
+    "unified": [
+      {
+        "gate": "U",
+        "run": "S1-r1",
+        "pair": "A-B",
+        "mixed": false,
+        "verdict_frozen": "DIR+",
+        "verdict": "UNDET",
+        "delta_frozen": 6,
+        "delta": 5
+      },
+      {
+        "gate": "U",
+        "run": "S2-r1",
+        "pair": "B-C",
+        "mixed": false,
+        "verdict_frozen": "POINT0",
+        "verdict": "POINT-",
+        "delta_frozen": 0,
+        "delta": -1
+      },
+      {
+        "gate": "U",
+        "run": "S3-r1",
+        "pair": "B-C",
+        "mixed": false,
+        "verdict_frozen": "POINT+",
+        "verdict": "POINT0",
+        "delta_frozen": 2,
+        "delta": 0
+      },
+      {
+        "gate": "U",
+        "run": "S3-r2",
+        "pair": "A-C",
+        "mixed": true,
+        "verdict_frozen": "POINT-",
+        "verdict": "POINT+",
+        "delta_frozen": -1,
+        "delta": 3
+      },
+      {
+        "gate": "U",
+        "run": "S3-r3",
+        "pair": "A-B",
+        "mixed": false,
+        "verdict_frozen": "POINT0",
+        "verdict": "POINT-",
+        "delta_frozen": 0,
+        "delta": -1
+      },
+      {
+        "gate": "U",
+        "run": "S3-r3",
+        "pair": "B-C",
+        "mixed": false,
+        "verdict_frozen": "POINT-",
+        "verdict": "POINT0",
+        "delta_frozen": -2,
+        "delta": 0
+      },
+      {
+        "gate": "Upp",
+        "run": "S1-r1",
+        "pair": "A-B",
+        "mixed": false,
+        "verdict_frozen": "DIR+",
+        "verdict": "UNDET",
+        "delta_frozen": 6,
+        "delta": 5
+      }
+    ],
+    "strict": [
+      {
+        "gate": "U",
+        "run": "S2-r2",
+        "pair": "B-C",
+        "mixed": false,
+        "verdict_frozen": "DIR-",
+        "verdict": "UNDET",
+        "delta_frozen": -1,
+        "delta": 1
+      },
+      {
+        "gate": "U",
+        "run": "S3-r3",
+        "pair": "A-B",
+        "mixed": false,
+        "verdict_frozen": "POINT0",
+        "verdict": "POINT-",
+        "delta_frozen": 0,
+        "delta": -1
+      }
+    ]
+  },
+  "note": "Cells whose re-execution under perm6 did not reproduce the frozen label (7 timeout-sensitive cells, all with gold width >= 7) keep their frozen label under all three rules; all other cells use the re-executed labels."
+}

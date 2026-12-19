@@ -1,0 +1,32 @@
+{
+  "title": "Availability-Aware Evaluation of LLM-Based Multi-Source SQL Composition: Protocol Sensitivity and Repeated-Run Evidence",
+  "description": "<p>Code, frozen inputs and records for an availability-aware evaluation protocol for LLM-based multi-source SQL composition. The package contains the frozen 180-task frame, cached gold results, ten main runs and six exploratory runs (5,400 main cells), per-cell records, audit worksheets, manifests (SHA-256), the reference implementation of the five-step comparison procedure (F1) and manuscript sources. Core verification uses no model calls.</p><p>Code is MIT-licensed; documentation and derived records are CC BY 4.0. Third-party benchmark material remains subject to the HARE, BIRD and Spider upstream licences.</p>",
+  "creators": [
+    {
+      "name": "Liu, Guanlong",
+      "affiliation": "Department of Information Engineering, Linyi Vocational University of Science and Technology, Linyi, Shandong 276025, China",
+      "orcid": "0009-0008-5671-0294"
+    }
+  ],
+  "keywords": [
+    "text-to-SQL",
+    "multi-source SQL composition",
+    "availability",
+    "partial identification",
+    "reproducibility",
+    "protocol"
+  ],
+  "license": "MIT",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-20",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/liuguanlonglong-coder/apin-availability-eval",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -1,0 +1,1442 @@
+{
+ "v2_01de19a7a903": {
+  "notes": "无 ROUND；计数均为 DISTINCT 整数，按账户数降序。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_02b7fc67810e": {
+  "notes": "题面问 1996 犯罪数、各县均值及高出值，未规定小数位；ROUND(...,1) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_03fbc0687a2e": {
+  "notes": "题面明确 “Round weights and differences to 2 decimals”，gold 三个 ROUND(...,2) 对应体重与差值。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_04902fdd0ed2": {
+  "notes": "每组平均单键数未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_055ba1670cad": {
+  "notes": "1993 平均交易数及差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_062592b82dda": {
+  "notes": "无 ROUND；长期贷款与 10-14 交易分别聚合后 LEFT JOIN。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_06ce4523ea42": {
+  "notes": "FRPM 超出均值与 SAT 均值/差未规定小数位；ROUND(1)/ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_073841f1f62d": {
+  "notes": "题面问 savings rate，未规定百分比/小数位；ROUND(2) 且乘 100 为一种约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_0ad80efac197": {
+  "notes": "平均年龄未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_0de19c6a22a1": {
+  "notes": "金额列为整数，ROUND(...,2) 不改变取值；按地区取最大总额无精度歧义。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_0e964f2bfed9": {
+  "notes": "题面问 FRPM 百分比、均值与差及 SAT 均值/差，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_0fb5d6e05ca2": {
+  "notes": "无 ROUND；Good 阵营 Speed 最低者 LIMIT 1（并列次序题面未要求）。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_10315892dbe5": {
+  "notes": "题面问 FRPM 百分比（eligibility rate in percent），未规定小数位；*100 后 ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_1072e7a50712": {
+  "notes": "题面问键型占全部分子键的百分比与平均氧原子数，未规定小数位；ROUND(2)/ROUND(4) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_10f7bb6f1642": {
+  "notes": "题面明确 “rounded to 2 decimals”，gold ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_12b8e97d9e7b": {
+  "notes": "题面问入学差与贫困率差距，未规定小数位；ROUND(1)/ROUND(4) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_1495c62ba8b5": {
+  "notes": "无 ROUND；三键/单键去重计数，限制 label='+'，排序含 single 降序 tiebreak。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_158a6118bc93": {
+  "notes": "q3 字符串精度到毫秒，换算为秒后 ROUND(...,3) 与源精度一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_15ff66008da2": {
+  "notes": "题面问份额与人均长期贷款数，未规定小数位；ROUND(...,2)/ROUND(...,3) 均为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_160b12c4b37f": {
+  "notes": "题面要求按秒给出；源 FastestLapTime 字符串精确到毫秒，ROUND(...,3) 与源精度一致且不改变数值；clue 由 \"took place\" 误触发。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_1669af2e8292": {
+  "notes": "无 ROUND；225 吨沉船与 English Channel 沉船的 killed 合计并列输出。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_1826d209de4f": {
+  "notes": "平均氯键数及平均总键数未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_186d9482d71d": {
+  "notes": "无 ROUND；以 P 为端点筛 connected 行并取对端元素，附分子原子数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_1a6d26964e8b": {
+  "notes": "金额源精度为 0.1，gold 各组总额均为 1 位小数（1397737.3/1081922.0/…），ROUND(...,2) 不改变数值，不构成精度选择。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_1bce6842ebc2": {
+  "notes": "平均单键数未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_1f7174922247": {
+  "notes": "题面仅要求 percentage，未规定小数位；gold ROUND(...,2) 为常见约定但非唯一。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2110c957c2f9": {
+  "notes": "平均交易数 ROUND(1)、平均最大余额 ROUND(2)、差 ROUND(1) 均未在题面规定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_23fee0d26ead": {
+  "notes": "无 ROUND；员工最多且被访问过的博物馆，按访客名展开。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_25b6278cb5e7": {
+  "notes": "题面明确份额 “(2 decimals)”，gold ROUND(pct,2) 一致；total_spent 金额源为 2 位（340.88），ROUND(2) 不改值。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_26d9ea028c06": {
+  "notes": "FRPM 率差未规定小数位；ROUND(4) 属任意精度。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_27e9ce4f5682": {
+  "notes": "题面问 charter 占全县学校百分比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_29b06fb74bc5": {
+  "notes": "题面问百分点差与入学差，未规定小数位；ROUND(4)/ROUND(2)/ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2ac55654e08b": {
+  "notes": "题面问键数与其均值的差，未规定小数位；均值非整数，ROUND(...,2) 是展示约定，不舍入同样合理。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2bd159792889": {
+  "notes": "题面问薪资差与余额差，未规定小数位；4 处 ROUND(2) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2e92735b5912": {
+  "notes": "题面问 free-meal 均值差与百分点差，未规定小数位；ROUND(1)/ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2f271f9932d7": {
+  "notes": "题面问 FRPM 百分比、非 charter 基准均值与差距，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_2f4dad4930be": {
+  "notes": "题面问差值，未规定小数位；ROUND(2) 展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_301a617ec971": {
+  "notes": "无 ROUND；最年长 SLE 患者取 Birthday 最小者，LatestLabDate=MAX(Date)，HCT>=52 计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_31d5b9711658": {
+  "notes": "无 ROUND；Marvel + Super Strength + Durability<50，按该值降序。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_3203cfdc5db7": {
+  "notes": "无 ROUND；月结账户按贷款额 RANK 取前 10，卡数/卡类型去重计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_3286d5243ffe": {
+  "notes": "题面问各 segment-country 占比，未规定小数位；金额列源 2 位下 ROUND(2) 不改值，但占比 ROUND(2) 属约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_32ee2e305399": {
+  "notes": "平均氯原子数、平均原子数及差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_33c5db4e3b67": {
+  "notes": "1993 账户平均支出及差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_351c290aff80": {
+  "notes": "题面只问各平均值与差值，未规定小数位；gold 对 5 个平均/差值列 ROUND(...,2) 属展示约定，不舍入同样合理。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_38c4e75a152a": {
+  "notes": "题面问两个队列的区域占比与平均薪资，未规定小数位；ROUND(1)/ROUND(0)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_391646203b92": {
+  "notes": "题面明确 “Round the percentage to 2 decimals”，gold ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_39c3f070a45d": {
+  "notes": "题面问持金卡账户各区域占比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_3e34bc8cffd3": {
+  "notes": "无 ROUND；JULIANDAY 差为整数天，不涉及舍入。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_4187b548ea0b": {
+  "notes": "FRPM 超出均值与 SAT 均值/差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_41cd8ecd0025": {
+  "notes": "平均客户年龄与客户数均值/差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_425492ea571a": {
+  "notes": "平均三科分未规定小数位，ROUND(1)；FRPM 份额 ROUND(2) 亦未规定（E5 救回任务）。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_42e692295265": {
+  "notes": "题面无精度/舍入要求，gold 亦未舍入；RANK()=1 保留并列（ties included），与题面一致；clue 由 “placed” 误触发。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_439b4f9711a5": {
+  "notes": "无 ROUND；薪资排名 RANK() OVER (ORDER BY A11 DESC) 与题面 “1 = highest” 一致。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_47261cc5a630": {
+  "notes": "题面问贷款占比、active share 及均值，未规定小数位；5 处 ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_485ff84724b7": {
+  "notes": "秒/均值/差未规定小数位；ROUND(3)/2/2 为展示约定；时间解析正确（1:34:50.616→5690.616）。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_48faa686ab87": {
+  "notes": "无 ROUND；Prachatice 账户按 VYDAJ 合计排序取前 5，卡类型由 OWNER 处分关联，无卡由 COALESCE 补；transaction_count 统计全部交易，为题面未限定的可接受读法。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_491bd41eaf08": {
+  "notes": "题面问当日消费总额及相当于最高月消费的倍数，未规定小数位；金额 ROUND(2) 与源精度一致，但倍数 ROUND(3) 会改变数值（gold 0.088），属任意精度。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_49221f46316b": {
+  "notes": "题面问两组平均 free meal 百分比，未规定小数位；且 gold 先对每校 ROUND(2) 再取均值（嵌套舍入），属额外约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_4a7b97cb13f6": {
+  "notes": "无 ROUND；金卡数、1998 前发卡数、贷款数、C/D 状态贷款额均为整数计数/求和。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_4c7aa1e5c9cb": {
+  "notes": "题面明确两处 “rounded to 2 decimals”，gold 两个 ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_5117be7ae740": {
+  "notes": "账户平均收入、全行均值及差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_5149f9ee457b": {
+  "notes": "题面问 Adelanto 学校占比与全州平均 FRPM 百分比，未规定小数位；ROUND(1)/ROUND(3) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_51f6469fb43e": {
+  "notes": "题面明确 “rounded to three decimals”，且源 FastestLapTime 精度到毫秒，ROUND(...,3) 与源精度一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_5315c045cf8b": {
+  "notes": "题面问 FRPM 百分比为全州均值的倍数，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_56b37ab66e2a": {
+  "notes": "特殊学校平均规模与差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_577a717ca097": {
+  "notes": "各科平均分未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_59b22aa7d5b9": {
+  "notes": "金额列为整数，ROUND(...,2) 不改变数值，不构成精度选择。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_59b696719126": {
+  "notes": "题面明确 “rounded to 2 decimals”，gold ROUND(AVG(...),2) 一致；排序 (total desc, series) 亦一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_5c7ad61d9e98": {
+  "notes": "无 ROUND；题面要求换算为秒（单位要求），gold 直接输出浮点秒数不做舍入；胜者时间按 H:MM:SS.mmm 解析。",
+  "q1": "Y",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_5ca757da8868": {
+  "notes": "平均原子数未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_5d4f94b3ec91": {
+  "notes": "各县平均分及差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_5fa66241fc75": {
+  "notes": "无 ROUND；两地区并列输出账户数、去重 owner 数、有贷款账户数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_63a86b220f86": {
+  "notes": "题面明确 “rounded to 4 decimals”，gold 两处 ROUND(...,4) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_6898e958d184": {
+  "notes": "excellence rate 未规定小数位；ROUND(4) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_6a8df54a2ffb": {
+  "notes": "无 ROUND；以 FastestLapTime 非空计“曾创最快圈”，按车手/赛季计数。疑点：若该列是每位车手个人最快圈而非全场最快圈，则口径偏宽（schema 语义待裁决人核对）；不影响本轮舍入分类。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_6aa4d4435b7e": {
+  "notes": "FastestLapTime 字符串精确到毫秒，换算为秒后 ROUND(...,3) 与源精度一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_6c9e80e8e034": {
+  "notes": "平均年龄/薪资差/失业率差未规定小数位；ROUND(1)/ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_6cf97b3194ee": {
+  "notes": "均值/差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_6df4b6c5435e": {
+  "notes": "无 ROUND；含氯键、总键、总原子均为去重整数计数，按含碳分子取前 5。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_6e1e7e56e854": {
+  "notes": "“多少倍全行均值”未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_6e3c53124717": {
+  "notes": "金额源精度 0.1，gold 各区域/性别总额均为 1 位小数（1396703.0/1378163.3/…），ROUND(...,2) 不改值。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_6f1f2cfd03be": {
+  "notes": "无 ROUND；NOT IN 排除损失过 225 吨船的战斗，损失数只计 English Channel。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_70af06dff872": {
+  "notes": "无 ROUND；1997-12-31 前开户，金卡按处分关联计数，仅保留 >=1 张。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_70b32d6d60f3": {
+  "notes": "题面要求百分比份额，未规定小数位；ROUND(2) 属约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_70dbcdec5844": {
+  "notes": "题面问按键型的全库均值与三键记录占比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_72aa585a6569": {
+  "notes": "题面问 excellence rate，未规定小数位；ROUND(3) 为任意精度。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_73edeaa0be08": {
+  "notes": "每组平均检查次数未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_73f0cf7796cc": {
+  "notes": "题面问平均贷款总额与差额，未规定小数位；gold ROUND(...,0) 取整属约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_74240848c632": {
+  "notes": "题面问键型占比与每分子平均键数，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_74955d823618": {
+  "notes": "题面问氯重原子键占全库键百分比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_75e7448c2925": {
+  "notes": "无 ROUND；以由 veterinarian 治疗过的狗的平均年龄为阈值，再按 owner 汇总治疗费用取前 3。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_76623dee63e7": {
+  "notes": "无 ROUND；1998 卡取现均值阈值为所有卡取现行均值，rank=1 取每户最大一笔；SIPO 合计 IFNULL 0。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_769b33a850d8": {
+  "notes": "氢原子超出均值未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_786b3b645c64": {
+  "notes": "题面问 FRPM 百分比与百分点差，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_78e68c04d921": {
+  "notes": "无 ROUND；“highest attribute value reached among them” 取这些女英雄所有属性最大值（非仅 Durability），与 “highest attribute value in whole table” 口径一致。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_7befe5fb8dbe": {
+  "notes": "县均值/缺口/LA 均值/高需求均值未规定小数位；ROUND(2) 展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_7c64c5444980": {
+  "notes": "无 ROUND；“t” 吨位船的 killed 汇总，COALESCE 补 0。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_7c8e17cc7814": {
+  "notes": "题面问平均 FRPM 百分比，未规定小数位；ROUND(...,4) 为任意精度。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_7e5ecced0d42": {
+  "notes": "题面明确 “Round the percentage to 2 decimals”，gold ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_7eefa0c6ca54": {
+  "notes": "平均贷款额/全行均值/差/平均余额未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_7f9ee7c67403": {
+  "notes": "题面问各组占比与平均入学，未规定小数位；ROUND(1)/ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_84a559b23884": {
+  "notes": "平均氯/氧原子数未规定小数位；ROUND(2)/ROUND(4) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_84d2b4112d75": {
+  "notes": "无 ROUND；致癌分子成键元素中剔除出现在三键中的元素。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_86bc73ecf74f": {
+  "notes": "每原子平均连接数未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_870f411d7888": {
+  "notes": "无 ROUND；以 FastestLapTime 非空作 “fastest lap time” 并按秒换算后与 Bahrain 均时比较；同 v2_6a8df54a2ffb，列语义若为个人最快圈则口径偏宽（疑点记录，待裁决）。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_880f53272d62": {
+  "notes": "题面问 FRPM 百分比、虚拟校平均入学与 SAT 差，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_886a4e1f16f4": {
+  "notes": "无 ROUND；LEFT JOIN + COALESCE 保证无死亡记录的战斗仍输出 0。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_887c3517ebb9": {
+  "notes": "题面问峰值余额超出均值的额及额度占比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_8c52f674cdd7": {
+  "notes": "题面 “made transactions at the gas stations in Slovakia in September 2012” 明确月份；gold SQL 仅以 yearmonth.Date='201209' 过滤客户，WHERE 子句仅 Country='SVK'、yearmonth.Date='201209'、Segment='KAM'，未对 transactions_1k.Date 加 2012-09 条件，属漏时间条件（同一客户其它月份的 SVK 交易也会被计入）。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "GOLD_ERR"
+ },
+ "v2_8dc70791f01e": {
+  "notes": "题面问 FRPM 百分比、与区均值差及全州均值，未规定小数位；ROUND(4)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_943ac23f82a9": {
+  "notes": "平均用时/最快圈速源精度为毫秒，但“倍数”ROUND(1) 无题面依据。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_949b88503607": {
+  "notes": "地区平均贷款额及差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_94c43f3e199c": {
+  "notes": "题面问平均 free meal eligibility rate，未规定小数位；ROUND(4) 为任意精度。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_97311f678b0b": {
+  "notes": "无 ROUND；>3 车商的国家按 CAR_NAMES 条目计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_976bf1f9b3a2": {
+  "notes": "题面问 FRPM 百分比与高出均值的分数，未规定小数位；ROUND(1)/ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_9b4143e76899": {
+  "notes": "题面问占全部 post-1980 车型百分比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_9cec305244a8": {
+  "notes": "题面问 FRPM 百分比、县均值、1500+ 占比与全州 SAT 均分，未规定小数位；ROUND(3)/ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_9ee1af5d44d8": {
+  "notes": "题面问全体分子平均原子数作对比，未规定小数位；ROUND(...,2) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_9fc488b4d834": {
+  "notes": "题面问 FRPM 平均百分比、最高值及均值差，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_a16798781eb3": {
+  "notes": "题面问月度占比，未规定小数位；ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_a30967f7a63d": {
+  "notes": "两种平均单键数及差未规定小数位；ROUND(4) 属任意精度。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_a38e5332e425": {
+  "notes": "各组平均收入/支出/余额/贷款额未规定小数位；12 处 ROUND(2) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_a3e71d8db6e9": {
+  "notes": "无 ROUND；按含单键分子统计元素去重原子数并 LEFT JOIN connected 计数，与题面一致。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_a55140a3cbbb": {
+  "notes": "平均净现金流未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_a6801caab2b0": {
+  "notes": "无 ROUND；q3 非空计数与 time 非空完赛计数按场 LEFT JOIN，无 q3 场次补 0。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_abc067601d44": {
+  "notes": "题面明确 “rounded to 2 decimals”，gold ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_af6289cda1c9": {
+  "notes": "无 ROUND；年龄用 JULIANDAY 差/365.25；并列时以 district_id 升序取一，题面未规定并列处理（需数据确认无并列）。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_afc681e09559": {
+  "notes": "金额源精度 0.1，gold 各总额均为 1 位小数（如 10060.8），ROUND(...,1) 不改变取值。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_afe8f6271eed": {
+  "notes": "题面问会员等级消费额与占比，未规定小数位；两处 ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_b1317128d4cb": {
+  "notes": "三个均值列未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_b3cf8d7514a6": {
+  "notes": "Prachatice 平均支出/差与全行平均贷款未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_b6d8689e0d4d": {
+  "notes": "无 ROUND；按开户月汇总账户数、交易数、贷款数/额。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_b8502962ba14": {
+  "notes": "无 ROUND；与 v2_78e68c04d921 同口径（属性全表最大与差值）。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_b89d1e06ee11": {
+  "notes": "题面问与 Alameda 县平均总分的差值，未规定小数位；ROUND(...,1) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_b977873e919b": {
+  "notes": "无 ROUND；按员工数取前 3，COUNT(*) 计访问、SUM(Num_of_Ticket) 计票数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_b99070ee9f03": {
+  "notes": "题面问多项百分比、平均交易数/支出及薪资差，未规定小数位；ROUND(1)/ROUND(2)/ROUND(0) 为展示约定（ROUND(0) 取整尤无题面依据）。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_bb4968eb5709": {
+  "notes": "题面问 1998 取款额占比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_be5580527455": {
+  "notes": "题面问 FRPM 百分比与高出全州均值的分数，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_bef0a87e8c14": {
+  "notes": "题面问本地资助学校占比与入学差均值，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_c35b40a77e6e": {
+  "notes": "题面明确 “rounded to 2 decimals”；gold 对差值与 avg_max_loan 都 ROUND(2)，同句约定，无相反要求。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_c4b48a3c85c7": {
+  "notes": "平均原子数及差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_c6b7a3bcf17e": {
+  "notes": "题面明确 FRPM 份额与差 “rounded to 2 decimals”；gold 同句对两个 SAT 均值也 ROUND(2)，属同一显示约定，无相反要求。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_c6e61f6e92e9": {
+  "notes": "题面问总量超出均值多少，未规定小数位；gold ROUND(2) 为展示约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_c6f9c3c43729": {
+  "notes": "题面问百分比与超出平均氢原子数，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_cad7c00af4b0": {
+  "notes": "单圈/胜场平均用时源为毫秒但 ROUND(...,1) 丢失精度，题面未规定小数位。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_cc5db8e0c250": {
+  "notes": "平均年龄未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_cdaaca7ceab4": {
+  "notes": "lapTimes 字符串精度到毫秒，“in seconds”下 ROUND(...,3) 与源精度一致且不改变数值。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_ce6501b9b993": {
+  "notes": "题面问犯罪数变化百分比与占均值百分比，未规定小数位；ROUND(2)/ROUND(1) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_cfb3f0795f78": {
+  "notes": "无 ROUND；按 disp.type 分组 COUNT(DISTINCT client_id)。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_d22df90feeb0": {
+  "notes": "无 ROUND；三键/单键去重计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_d31031fbfa65": {
+  "notes": "与账户均值/全行均值差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_d671c95bdd09": {
+  "notes": "平均键数/差 ROUND(2)、氢原子比 ROUND(4) 均未在题面规定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_d6b5ca5f7ee5": {
+  "notes": "无 ROUND；国家维度统计 BJ 频道数及这些频道播出的全部卡通数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_d9749762cefe": {
+  "notes": "平均贷款额及与全行均值差未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_da2cc4b7adc6": {
+  "notes": "两组平均交易数/收入/支出及全行均值未规定小数位；ROUND(1)/ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_db086dd8159a": {
+  "notes": "无 ROUND；DC 出版 + 两个能力之一 + Durability 低于全表均值，按名排序。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_dcfff6d4e293": {
+  "notes": "无 ROUND；open_year > 2011 的博物馆访问按访客汇总票数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_dd5f9744febc": {
+  "notes": "与县平均阅读分的差值未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_df3bb6923375": {
+  "notes": "题面问氯元素占比（composition in percentage），未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_dfd93e3c82bb": {
+  "notes": "全行平均交易数及差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_e19a7f036ed0": {
+  "notes": "差值未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_e1ccd160833c": {
+  "notes": "题面要百分比与平均 Durability，gold 无 ROUND；百分比 49.4666…、均值 45.7463… 未舍入不影响语义。",
+  "q1": "Y",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_e54f6f538714": {
+  "notes": "无 ROUND；3 位最年轻车手按 dob 排序，wins/points/积分赛季计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_e609d218bf00": {
+  "notes": "平均交易额未规定小数位；ROUND(2) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_ea4980891fa5": {
+  "notes": "题面问学区均值、领先分及 FRPM 百分比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_ea722838581a": {
+  "notes": "无 ROUND；月结账户按区域汇总贷款数/额与 active 数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_ec3aae152e78": {
+  "notes": "金额源精度 0.1，gold 各区域总额均为 1 位小数（3780660.3/3527644.0/…），ROUND(...,2) 不改值。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_ed7ddb8e93a6": {
+  "notes": "题面明确 “rounded to 2 decimals”，gold ROUND(...,2) 一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "N",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_ed85c85904c7": {
+  "notes": "无 ROUND；long loan 条件 (duration>24 且开户<1997) 一致，全行最小额用于差值。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_f28ee87164c3": {
+  "notes": "题面问成键原子百分比，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_f2e8db61ca0d": {
+  "notes": "lapTimes 精度到毫秒，“in seconds”下 ROUND(...,3) 与源精度一致。",
+  "q1": "Y",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_f3b2086d70bb": {
+  "notes": "题面明确要百分点差（percentage points），gold 不做舍入直接输出浮点差（15.1404…）；题面未规定小数位，不舍入可接受。",
+  "q1": "Y",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_f41f03df2162": {
+  "notes": "题面问多项百分比与百分点差，未规定小数位；5 处 ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_f57aa8d52503": {
+  "notes": "无 ROUND；finishers 以 time 非空判定，最快圈取该场 FastestLapTime 最小值（源字符串格式下字典序与数值序一致），与题面一致。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_f5e34e180916": {
+  "notes": "区内平均交易数及差未规定小数位；ROUND(1) 约定。",
+  "q1": "N",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_f74dd2de75fb": {
+  "notes": "百分比未规定小数位；平均氯原子数 ROUND(2) 亦无题面依据。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_fc1db6f95aad": {
+  "notes": "无 ROUND；按区域计 1996 开户数并汇总 OWNER 性别计数。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_fc2b076e455a": {
+  "notes": "题面问 FRPM 百分比、百分点差与分数差，未规定小数位；ROUND(2) 为展示约定。",
+  "q1": "Y",
+  "q2": "N",
+  "q3": "Y",
+  "q4": "Y",
+  "verdict": "UNDER"
+ },
+ "v2_fefa36faf925": {
+  "notes": "无 ROUND；金额最大贷款用 RANK()=1（允许并列），最年轻借款 owner 取 birth_date 最大。",
+  "q1": "N",
+  "q2": "NA",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ },
+ "v2_ff76cd86946a": {
+  "notes": "金额和均为 1 位小数（2774866.3/673671.2/…），ROUND(...,1) 与源精度一致、不改值。",
+  "q1": "N",
+  "q2": "Y",
+  "q3": "Y",
+  "q4": "N",
+  "verdict": "OK"
+ }
+}

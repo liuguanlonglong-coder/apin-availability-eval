@@ -1,0 +1,650 @@
+{
+  "diagnostic": "L22 independent oracle audit of L20 width-unified column-permutation comparator",
+  "script_sha256": "733840031ba5050a499b8eb95ed9bf7e698236c4b70f70debf60e337fa81e084",
+  "small_instance_oracle": {
+    "exhaustive": [
+      {
+        "config": {
+          "name": "w2_n2_d2",
+          "w": 2,
+          "n": 2,
+          "vals": [
+            0,
+            1
+          ]
+        },
+        "matrices": 16,
+        "ordered_pairs": 256,
+        "oracle_exact_pairs": 46,
+        "disagreements": 0,
+        "example": null
+      },
+      {
+        "config": {
+          "name": "w2_n3_d3",
+          "w": 2,
+          "n": 3,
+          "vals": [
+            0,
+            1,
+            null
+          ]
+        },
+        "matrices": 729,
+        "ordered_pairs": 531441,
+        "oracle_exact_pairs": 6945,
+        "disagreements": 0,
+        "example": null
+      },
+      {
+        "config": {
+          "name": "w3_n3_d2",
+          "w": 3,
+          "n": 3,
+          "vals": [
+            0,
+            1
+          ]
+        },
+        "matrices": 512,
+        "ordered_pairs": 262144,
+        "oracle_exact_pairs": 10640,
+        "disagreements": 0,
+        "example": null
+      },
+      {
+        "config": {
+          "name": "w4_n2_d2",
+          "w": 4,
+          "n": 2,
+          "vals": [
+            0,
+            1
+          ]
+        },
+        "matrices": 256,
+        "ordered_pairs": 65536,
+        "oracle_exact_pairs": 4462,
+        "disagreements": 0,
+        "example": null
+      },
+      {
+        "config": {
+          "name": "w3_n2_d2",
+          "w": 3,
+          "n": 2,
+          "vals": [
+            0,
+            1
+          ]
+        },
+        "matrices": 64,
+        "ordered_pairs": 4096,
+        "oracle_exact_pairs": 420,
+        "disagreements": 0,
+        "example": null
+      }
+    ],
+    "targeted": [
+      {
+        "name": "reviewer_counterexample_equal_marginals_swap_fixes",
+        "gen": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "gold": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "equal_marginals_different_joint_no_permutation",
+        "gen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "gold": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "expected": false,
+        "fast_status": "NOMATCH",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      },
+      {
+        "name": "unique_column_marginals_permutation",
+        "gen": [
+          [
+            9,
+            1,
+            2
+          ],
+          [
+            8,
+            3,
+            4
+          ]
+        ],
+        "gold": [
+          [
+            1,
+            2,
+            9
+          ],
+          [
+            3,
+            4,
+            8
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "two_columns_identical_marginals",
+        "gen": [
+          [
+            1,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            6
+          ]
+        ],
+        "gold": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            1,
+            0,
+            6
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "name": "three_columns_identical_marginals",
+        "gen": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "gold": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "duplicate_columns",
+        "gen": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "gold": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "duplicate_columns_no_match",
+        "gen": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "gold": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "expected": false,
+        "fast_status": "NOMATCH",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      },
+      {
+        "name": "nulls_swapped_columns",
+        "gen": [
+          [
+            null,
+            1
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "gold": [
+          [
+            1,
+            null
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "nulls_vs_zero_not_equal",
+        "gen": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "gold": [
+          [
+            null,
+            1
+          ],
+          [
+            1,
+            null
+          ]
+        ],
+        "expected": false,
+        "fast_status": "NOMATCH",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      },
+      {
+        "name": "duplicate_rows_row_order_changed",
+        "gen": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "gold": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "row_order_only_permuted",
+        "gen": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "gold": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "mixed_types_int_str_not_equal_after_norm",
+        "gen": [
+          [
+            "1",
+            2
+          ],
+          [
+            "3",
+            "4"
+          ]
+        ],
+        "gold": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "expected": false,
+        "fast_status": "NOMATCH",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      },
+      {
+        "name": "mixed_types_int_float_equal_after_norm",
+        "gen": [
+          [
+            1,
+            2.0
+          ],
+          [
+            3.0,
+            4
+          ]
+        ],
+        "gold": [
+          [
+            2.0,
+            1
+          ],
+          [
+            4,
+            3.0
+          ]
+        ],
+        "expected": true,
+        "fast_status": "EXACT",
+        "oracle_exact": true,
+        "agree": true,
+        "fast_mapping": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "different_row_counts",
+        "gen": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "gold": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "expected": false,
+        "fast_status": "ROWS",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      },
+      {
+        "name": "different_widths",
+        "gen": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "gold": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "expected": false,
+        "fast_status": "WIDTH",
+        "oracle_exact": false,
+        "agree": true,
+        "fast_mapping": null
+      }
+    ],
+    "targeted_disagreements": 0,
+    "targeted_expectation_failures": 0,
+    "random_stress": {
+      "pairs": 3000,
+      "oracle_exact_pairs": 1481,
+      "disagreements": 0,
+      "widths": [
+        4,
+        5,
+        6
+      ],
+      "vals": [
+        0,
+        1,
+        null,
+        "1"
+      ]
+    },
+    "total_pairs": 866488,
+    "total_disagreements": 0
+  },
+  "width7_real_data": {
+    "jobs": 503,
+    "rowcap": 12,
+    "exec_error": 16,
+    "compared": 475,
+    "fast_exact": 120,
+    "oracle_exact": 120,
+    "disagreements": 0,
+    "frozen_exact_among_compared": 77,
+    "oracle_added_vs_frozen": 43,
+    "fast_label_mismatch_vs_frozen": 43,
+    "disagreement_examples": []
+  },
+  "overall": {
+    "total_small_pairs": 866488,
+    "small_disagreements": 0,
+    "width7_disagreements": 0,
+    "verdict": "PASS"
+  },
+  "note": "The fast procedure groups columns by marginal value multiset and, within each equal-signature group, enumerates every permutation of the group; it therefore does not merely check the fixed column order. The oracle enumerates all w! permutations of gold columns. All width-7 real cells were checked against a 7! oracle."
+}

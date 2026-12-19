@@ -1,0 +1,5 @@
+# Core verification (D1-D3, F1) uses only the Python standard library.
+# Optional extras:
+numpy>=1.26            # only p5/_audit_l14_16.py
+python-docx>=1.2       # only manuscript rebuild
+html-for-docx>=1.2     # only manuscript rebuild

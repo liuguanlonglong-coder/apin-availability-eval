@@ -1,0 +1,55 @@
+{
+  "build_id": "P5-FRAME-CENSUS-01",
+  "generated_at": "2026-12-15T15:17:51",
+  "source_pool": "HARE_raw/full_test.jsonl (1600)",
+  "frame_definition": [
+    "dialect == sqlite",
+    "len(source_ids) >= 2 (multi-source)",
+    "database present in DB_raw",
+    "gold SQL executes without error and returns >= 1 row"
+  ],
+  "n_pool": 1600,
+  "n_multi_source_sqlite": 230,
+  "n_frame": 180,
+  "n_excluded": 50,
+  "excluded_reason_counts": {
+    "db_not_in_DB_raw": 50
+  },
+  "n_in_p2_36": 36,
+  "n_new_vs_p2": 144,
+  "benchmark_counts": {
+    "bird_cleaned": 128,
+    "bird_mini_dev": 36,
+    "spider1": 16
+  },
+  "category_counts": {
+    "structural changes": 89,
+    "shared joins": 51,
+    "structural changes + shared joins": 15,
+    "parametric changes + structural changes": 5,
+    "structural changes + shared concepts": 6,
+    "shared joins + shared concepts": 7,
+    "parametric changes + shared joins": 4,
+    "parametric changes + shared concepts": 3
+  },
+  "database_counts": {
+    "california_schools": 39,
+    "toxicology": 31,
+    "financial": 64,
+    "formula_1": 15,
+    "tvshow": 3,
+    "superhero": 9,
+    "thrombosis_prediction": 2,
+    "debit_card_specializing": 4,
+    "museum_visit": 5,
+    "dog_kennels": 2,
+    "battle_death": 4,
+    "car_1": 2
+  },
+  "n_with_distractor": 173,
+  "n_degraded_sources": 6,
+  "sha256_inputs": "1d995d297f373f477aa2ed054ec50ed086bbfcb3bc34045e4e026670d2d0d4d1",
+  "sha256_full_test": "35914de361a6b694f5ed6ab0a68d89fe031d443ce40ed2d7cf00b24524c96a2a",
+  "sha256_exp2_inputs": "e47c97b9529e50f862ee041180a345857b5627754f8587b89d88a13d1fdff3a3",
+  "note": "全帧 census，无抽样；比例是有限帧精确比例，不做抽样推断。"
+}

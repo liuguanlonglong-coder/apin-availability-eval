@@ -1,0 +1,49 @@
+{
+ "source": "p5/_gold_candidates8.json (recomputed by local scan of 10 runs x 3 arms; u=1, no exec error)",
+ "criteria": ">=15 successful executions, all differ from gold under perm6, <=2 distinct result multisets",
+ "confirmed_gold_errors": [],
+ "suspected_shape_issues": [
+  {
+   "sample_id": "v2_6f1f2cfd03be",
+   "database_id": "battle_death",
+   "issue": "gold SELECT 返回 3 列 (loss_rank, battle_name, ships_lost)，题面只要 name 与 ships lost；rank 列多余（值本身与模型一致：4 场战斗各 1 艘）。属输出形状与题面不一致，需人工裁决；非内容算错。"
+  }
+ ],
+ "not_gold_errors": [
+  {
+   "sample_id": "v2_055ba1670cad",
+   "database_id": "financial",
+   "reason": "舍入：gold 391.1/263.9 vs 模型未舍入 391.0948…/263.905…（gold ROUND(1) 与源精度不冲突；UNDER 类）"
+  },
+  {
+   "sample_id": "v2_1bce6842ebc2",
+   "database_id": "toxicology",
+   "reason": "舍入：gold ROUND(avg,2)=21.89 vs 模型 21.8925…；列序已被 perm6 容忍（3 列），值集合一致"
+  },
+  {
+   "sample_id": "v2_491bd41eaf08",
+   "database_id": "debit_card_specializing",
+   "reason": "舍入：gold ROUND(ratio,3)=0.088 vs 模型 0.08842…（金额列一致）"
+  },
+  {
+   "sample_id": "v2_56b37ab66e2a",
+   "database_id": "california_schools",
+   "reason": "列序：gold 7 列顺序与题面一致；模型把 avg 与 diff 列对调。7 列 >6，perm6 不做列置换宽容，故判 DIFFERENT；非 gold 错"
+  },
+  {
+   "sample_id": "v2_72aa585a6569",
+   "database_id": "california_schools",
+   "reason": "舍入：gold excellence_rate ROUND(3) vs 模型未舍入（0.6744…）；DOC 取值在两模型变体间不同但 gold 与题面一致"
+  },
+  {
+   "sample_id": "v2_943ac23f82a9",
+   "database_id": "formula_1",
+   "reason": "舍入：gold 对 avg/lap 比值 ROUND(1)=76.2 vs 模型未舍入 76.187…；另有模型变体把比值算成倒数 0.0131（模型错，非 gold 错）"
+  },
+  {
+   "sample_id": "v2_ce6501b9b993",
+   "database_id": "financial",
+   "reason": "舍入：gold pct_of_avg ROUND(1)=1766.4/387.2/386.0 vs 模型 1766.42/387.23/385.97"
+  }
+ ]
+}

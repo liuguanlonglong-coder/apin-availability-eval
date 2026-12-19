@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Experiment-2 Fixed Retrieval Input Record",
+  "description": "M1/M2/M3 共用的唯一输入。M0 仅使用 question+schema。同一 sample_id 的该记录在方法间必须逐字节一致（见 fairness_check.py）。",
+  "type": "object",
+  "required": ["sample_id", "database_id", "question", "schema", "retrieved_sources", "gold_sql"],
+  "additionalProperties": false,
+  "properties": {
+    "sample_id": {"type": "string"},
+    "database_id": {"type": "string"},
+    "benchmark": {"type": "string"},
+    "dialect": {"type": "string"},
+    "question": {"type": "string", "minLength": 5},
+    "schema": {
+      "type": "object",
+      "required": ["tables"],
+      "properties": {
+        "tables": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["columns"],
+            "properties": {
+              "columns": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["name", "type"],
+                  "properties": {
+                    "name": {"type": "string"},
+                    "type": {"type": "string"},
+                    "pk": {"type": "boolean"}
+                  }
+                }
+              },
+              "foreign_keys": {"type": "array"},
+              "row_count": {"type": ["integer", "null"]}
+            }
+          }
+        }
+      }
+    },
+    "retrieved_sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "按 HARE offered_source_ids 原始排序；含未被使用的干扰源，用于检验覆盖率门控是否被误导",
+      "items": {
+        "type": "object",
+        "required": ["rank", "source_id", "sql", "availability"],
+        "properties": {
+          "rank": {"type": "integer", "minimum": 1},
+          "source_id": {"type": "string"},
+          "source_question": {"type": ["string", "null"]},
+          "sql": {"type": ["string", "null"]},
+          "availability": {"type": "string", "enum": ["ok", "sql_text_missing"]},
+          "reused_components": {
+            "type": "array",
+            "description": "恒为空数组：由方法自行标注，输入不提供人工预处理结果（防泄漏）",
+            "maxItems": 0
+          },
+          "source_conditions": {
+            "type": "array",
+            "description": "恒为空数组：同上",
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    "gold_sql": {"type": "string", "description": "仅评价阶段使用，模型调用时剔除"},
+    "meta": {"type": "object"}
+  }
+}

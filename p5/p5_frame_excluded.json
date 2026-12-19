@@ -1,0 +1,252 @@
+[
+  {
+    "sample_id": "v2_2d149890d032",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_2e11d4c7efb0",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_8509c8a2aa88",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "concert_singer"
+  },
+  {
+    "sample_id": "v2_cea58a8029f9",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_80d5086be7fd",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_8ff132d746cb",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "codebase_community"
+  },
+  {
+    "sample_id": "v2_1abf932e32c7",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_1b273edbd2e1",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_9ea5ded74128",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "codebase_community"
+  },
+  {
+    "sample_id": "v2_0372d8dcdfd3",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "concert_singer"
+  },
+  {
+    "sample_id": "v2_b77bb23a984b",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "pets_1"
+  },
+  {
+    "sample_id": "v2_23b575343267",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_fd7303449ca5",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "pets_1"
+  },
+  {
+    "sample_id": "v2_a04abb12b8ef",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_23e4bbd3f836",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_990c45563284",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_c29628bfcc1d",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "concert_singer"
+  },
+  {
+    "sample_id": "v2_13c659ad4233",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "concert_singer"
+  },
+  {
+    "sample_id": "v2_e6f151912b26",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_1e87adc082b3",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_0dbc87ff81f5",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_f751f9d3c59b",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_f049aed65534",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_d698d5822503",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_9a3082f96cfa",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_8c42c21280db",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_303f9b52edba",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_6740ae5b6b57",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_ac5c1e72095a",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_1f7b86abc50f",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_9a542ae936c4",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_1bb188a502bb",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_512b0fbd91f2",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_b9421db2495f",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_678e9bdd7bbf",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_eb2b4145bf72",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "card_games"
+  },
+  {
+    "sample_id": "v2_1b97d8f3a696",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_55b62cc26d04",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_3a69663629cf",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_c015ce2c9af5",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_fd51044d9864",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "codebase_community"
+  },
+  {
+    "sample_id": "v2_cfd92aef11c2",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "codebase_community"
+  },
+  {
+    "sample_id": "v2_fc6ca7842ff5",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_56a0adc04c21",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "E_commerce"
+  },
+  {
+    "sample_id": "v2_b9572db2ff70",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_2ad5ccb0374e",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_0dccd0362e41",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "pets_1"
+  },
+  {
+    "sample_id": "v2_0b0062ef76bd",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "european_football_2"
+  },
+  {
+    "sample_id": "v2_e6a0836c7b73",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "student_club"
+  },
+  {
+    "sample_id": "v2_7ed8179994bb",
+    "reason": "db_not_in_DB_raw",
+    "database_id": "pets_1"
+  }
+]
